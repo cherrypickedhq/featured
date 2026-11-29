@@ -1662,5 +1662,21 @@
     "slug": "morluto-rea",
     "hook": "Reverse engineer any app or binary",
     "pitch": "Turn a binary or app into readable insight fast. Use the CLI to analyze a JavaScript/Electron directory or feed native binaries to GNU objdump or Rizin, all powered by AI agents."
+  },
+  {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie",
+    "about": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
+    "builder": "yetone",
+    "builderUrl": "https://github.com/yetone",
+    "stars": 38433,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/7iCLJOhEX5o",
+    "instagram": "https://www.instagram.com/reel/DgT_P9XMN6s/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3gfirxv2q2j",
+    "featuredAt": "2026-11-29T04:37:29.675Z",
+    "slug": "yetone-magpie",
+    "hook": "Menu bar app for all your AI coding models",
+    "pitch": "Stop hoarding AI subscriptions. magpie connects all your AI agents and models behind a single local gateway right from your menu bar, automatically routing to backup accounts when quotas run out."
   }
 ]

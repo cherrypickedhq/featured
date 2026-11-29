@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (104)
+## Featured (105)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**yetone/magpie**](https://github.com/yetone/magpie)<br><sub>★ 38k · Go</sub> | Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar. | [yetone](https://github.com/yetone) | [Short](https://youtube.com/shorts/7iCLJOhEX5o) · [Reel](https://www.instagram.com/reel/DgT_P9XMN6s/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3gfirxv2q2j) | 2026-11-29 |
 | [**morluto/rea**](https://github.com/morluto/rea)<br><sub>★ 465k · TypeScript</sub> | Reverse engineer anything with agents, from app behavior down to native binaries. | [morluto](https://github.com/morluto) | [Short](https://youtube.com/shorts/hVAkDx6iXds) · [Reel](https://www.instagram.com/reel/DgSfOj8h7PX/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ewlyqm3h2b) | 2026-11-28 |
 | [**nexu-io/open-design**](https://github.com/nexu-io/open-design)<br><sub>★ 109k · TypeScript</sub> | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presen… | [OpenDesign team](https://github.com/nexu-io) | [Short](https://youtube.com/shorts/Pwf9fyByoUE) · [Reel](https://www.instagram.com/reel/DgR8ydoBvYC/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3efsnsc5r23) | 2026-11-28 |
 | [**ulsklyc/yuvomi**](https://github.com/ulsklyc/yuvomi)<br><sub>★ 2.4k · JavaScript</sub> | One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more i… | [Ulaş Kalaycı](https://github.com/ulsklyc) | [Short](https://youtube.com/shorts/xRnKfkIoZvk) · [Reel](https://www.instagram.com/reel/DgRaePYyjoF/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3duzorxre2u) | 2026-11-28 |
