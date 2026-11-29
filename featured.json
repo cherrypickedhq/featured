@@ -1678,5 +1678,21 @@
     "slug": "yetone-magpie",
     "hook": "Menu bar app for all your AI coding models",
     "pitch": "Stop hoarding AI subscriptions. magpie connects all your AI agents and models behind a single local gateway right from your menu bar, automatically routing to backup accounts when quotas run out."
+  },
+  {
+    "repo": "mohitagw15856/pm-claude-skills",
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "about": "1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+    "builder": "Mohit Aggarwal",
+    "builderUrl": "https://github.com/mohitagw15856",
+    "stars": 1573,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/GoBHoRBmRPQ",
+    "instagram": "https://www.instagram.com/reel/DgUhn1kAabq/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3gwbctg3r22",
+    "featuredAt": "2026-11-29T09:37:28.615Z",
+    "slug": "mohitagw15856-pm-claude-skills",
+    "hook": "Over a thousand AI prompts",
+    "pitch": "Turn messy customer notes into clean project plans, PRDs, and stakeholder updates instantly. This open-source library gives your AI assistant over a thousand professional markdown templates for real work."
   }
 ]
