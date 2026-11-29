@@ -1694,5 +1694,21 @@
     "slug": "mohitagw15856-pm-claude-skills",
     "hook": "Over a thousand AI prompts",
     "pitch": "Turn messy customer notes into clean project plans, PRDs, and stakeholder updates instantly. This open-source library gives your AI assistant over a thousand professional markdown templates for real work."
+  },
+  {
+    "repo": "tinyhumansai/openhuman",
+    "url": "https://github.com/tinyhumansai/openhuman",
+    "about": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+    "builder": "Tiny Humans team",
+    "builderUrl": "https://github.com/tinyhumansai",
+    "stars": 42741,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/MQcD3gzS9Xo",
+    "instagram": "https://www.instagram.com/reel/DgVD7pqzlim/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3hgzu4zcl2o",
+    "featuredAt": "2026-11-29T14:37:39.110Z",
+    "slug": "tinyhumansai-openhuman",
+    "hook": "AI Photoshop warning",
+    "pitch": "OpenHuman is an open-source Rust harness that lets you run hundreds of AI agents on a cheap VPS. Public benchmarks show it finishes tasks about twice as fast while using far fewer tokens. Ideal for desktop use or as a library."
   }
 ]
