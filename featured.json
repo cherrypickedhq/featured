@@ -1710,5 +1710,21 @@
     "slug": "tinyhumansai-openhuman",
     "hook": "AI Photoshop warning",
     "pitch": "OpenHuman is an open-source Rust harness that lets you run hundreds of AI agents on a cheap VPS. Public benchmarks show it finishes tasks about twice as fast while using far fewer tokens. Ideal for desktop use or as a library."
+  },
+  {
+    "repo": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "about": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "builder": "InfiniFlow team",
+    "builderUrl": "https://github.com/infiniflow",
+    "stars": 94375,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/B-fWjHcaDFM",
+    "instagram": "https://www.instagram.com/reel/DgWkDSZhU-E/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ivxqg62r2n",
+    "featuredAt": "2026-11-30T04:37:33.897Z",
+    "slug": "infiniflow-ragflow",
+    "hook": "Elon Musk bought Twitter",
+    "pitch": "Connect your files to smart AI systems with an open-source RAG engine built in Go. It parses messy documents, handles multi-step questions, and provides grounded citations."
   }
 ]
