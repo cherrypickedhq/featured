@@ -1742,5 +1742,21 @@
     "slug": "code-yeongyu-oh-my-openagent",
     "hook": "OmO: Multi-agent prompt runner",
     "pitch": "OmO lets you type a single keyword like \"mass ulw\" and it builds a parallel graph of agents to research, code, and deploy. Install in one line with a curl script and run the \"omo\" command to start a session."
+  },
+  {
+    "repo": "vstorm-co/pydantic-deepagents",
+    "url": "https://github.com/vstorm-co/pydantic-deepagents",
+    "about": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills, checkpoints, unlimited context - on Pydantic AI, any model.",
+    "builder": "Vstorm team",
+    "builderUrl": "https://github.com/vstorm-co",
+    "stars": 1122,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/lG2SBuyZoZM",
+    "instagram": "https://www.instagram.com/reel/DgXovnhBM9I/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3jxiulsbo2p",
+    "featuredAt": "2026-11-30T14:37:33.880Z",
+    "slug": "vstorm-co-pydantic-deepagents",
+    "hook": "Open source Claude Code for your terminal",
+    "pitch": "Run a smart AI agent in your terminal with tool-calling, sandboxed execution, and live run forking. Split your agent into parallel branches to test different approaches and let an AI judge pick the winning code."
   }
 ]
