@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (108)
+## Featured (109)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**code-yeongyu/oh-my-openagent**](https://github.com/code-yeongyu/oh-my-openagent)<br><sub>★ 71k · TypeScript</sub> | OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. | [YeonGyu-Kim](https://github.com/code-yeongyu) | [Short](https://youtube.com/shorts/LPNT7icr74A) · [Reel](https://www.instagram.com/reel/DgXGZJ6JxKR/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3jgq5yzkn2l) | 2026-11-30 |
 | [**infiniflow/ragflow**](https://github.com/infiniflow/ragflow)<br><sub>★ 94k · Go</sub> | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | [InfiniFlow team](https://github.com/infiniflow) | [Short](https://youtube.com/shorts/B-fWjHcaDFM) · [Reel](https://www.instagram.com/reel/DgWkDSZhU-E/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ivxqg62r2n) | 2026-11-30 |
 | [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman)<br><sub>★ 43k · Rust</sub> | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS. | [Tiny Humans team](https://github.com/tinyhumansai) | [Short](https://youtube.com/shorts/MQcD3gzS9Xo) · [Reel](https://www.instagram.com/reel/DgVD7pqzlim/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3hgzu4zcl2o) | 2026-11-29 |
 | [**mohitagw15856/pm-claude-skills**](https://github.com/mohitagw15856/pm-claude-skills)<br><sub>★ 1.6k · JavaScript</sub> | 1,310 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll… | [Mohit Aggarwal](https://github.com/mohitagw15856) | [Short](https://youtube.com/shorts/GoBHoRBmRPQ) · [Reel](https://www.instagram.com/reel/DgUhn1kAabq/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3gwbctg3r22) | 2026-11-29 |

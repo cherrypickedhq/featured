@@ -1726,5 +1726,21 @@
     "slug": "infiniflow-ragflow",
     "hook": "Elon Musk bought Twitter",
     "pitch": "Connect your files to smart AI systems with an open-source RAG engine built in Go. It parses messy documents, handles multi-step questions, and provides grounded citations."
+  },
+  {
+    "repo": "code-yeongyu/oh-my-openagent",
+    "url": "https://github.com/code-yeongyu/oh-my-openagent",
+    "about": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+    "builder": "YeonGyu-Kim",
+    "builderUrl": "https://github.com/code-yeongyu",
+    "stars": 70985,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/LPNT7icr74A",
+    "instagram": "https://www.instagram.com/reel/DgXGZJ6JxKR/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3jgq5yzkn2l",
+    "featuredAt": "2026-11-30T09:37:37.622Z",
+    "slug": "code-yeongyu-oh-my-openagent",
+    "hook": "OmO: Multi-agent prompt runner",
+    "pitch": "OmO lets you type a single keyword like \"mass ulw\" and it builds a parallel graph of agents to research, code, and deploy. Install in one line with a curl script and run the \"omo\" command to start a session."
   }
 ]
