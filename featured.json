@@ -1758,5 +1758,21 @@
     "slug": "vstorm-co-pydantic-deepagents",
     "hook": "Open source Claude Code for your terminal",
     "pitch": "Run a smart AI agent in your terminal with tool-calling, sandboxed execution, and live run forking. Split your agent into parallel branches to test different approaches and let an AI judge pick the winning code."
+  },
+  {
+    "repo": "PerryTS/perry",
+    "url": "https://github.com/PerryTS/perry",
+    "about": "A native TypeScript/JavaScript compiler written in Rust. Compiles TypeScript/JavaScript directly to executables using SWC and LLVM.",
+    "builder": "Perry team",
+    "builderUrl": "https://github.com/PerryTS",
+    "stars": 5122,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/ZBUGKQr2M-Y",
+    "instagram": "https://www.instagram.com/reel/DgZI19wCL0v/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3lggebqsk2g",
+    "featuredAt": "2026-12-01T04:37:29.450Z",
+    "slug": "perryts-perry",
+    "hook": "Compile TypeScript to native binaries",
+    "pitch": "Write the TypeScript you already know and get a standalone executable—no Node, no Electron. A hello-world app is only ~34 KB, and the same code can target macOS, Windows, Linux, iOS, Android and more."
   }
 ]
