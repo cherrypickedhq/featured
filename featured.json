@@ -1790,5 +1790,21 @@
     "slug": "nhost-nhost",
     "hook": "Database and backend, no assembly required",
     "pitch": "Skip weeks of login and storage setup. nhost gives you a PostgreSQL database, Hasura GraphQL API, auth and file storage out of the box, all open-source. Just spin it up with the CLI and start querying data instantly."
+  },
+  {
+    "repo": "expo/expo",
+    "url": "https://github.com/expo/expo",
+    "about": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
+    "builder": "Expo team",
+    "builderUrl": "https://github.com/expo",
+    "stars": 53602,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/ZYydOY4NeYU",
+    "instagram": "https://www.instagram.com/reel/DgaNgSNSyyB/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3mhxazqas2p",
+    "featuredAt": "2026-12-01T14:37:29.945Z",
+    "slug": "expo-expo",
+    "hook": "Universal app framework",
+    "pitch": "Build universal native apps using React and JavaScript. It includes the Expo SDK, modules API, router, and CLI so you can easily target Android, iOS, and the web."
   }
 ]
