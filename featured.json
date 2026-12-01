@@ -1774,5 +1774,21 @@
     "slug": "perryts-perry",
     "hook": "Compile TypeScript to native binaries",
     "pitch": "Write the TypeScript you already know and get a standalone executable—no Node, no Electron. A hello-world app is only ~34 KB, and the same code can target macOS, Windows, Linux, iOS, Android and more."
+  },
+  {
+    "repo": "nhost/nhost",
+    "url": "https://github.com/nhost/nhost",
+    "about": "The Open Source Firebase Alternative with GraphQL.",
+    "builder": "Nhost team",
+    "builderUrl": "https://github.com/nhost",
+    "stars": 9393,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/0Am4XFgwwtM",
+    "instagram": "https://www.instagram.com/reel/DgZrLBuBpp4/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3lx6rjcz22v",
+    "featuredAt": "2026-12-01T09:37:30.049Z",
+    "slug": "nhost-nhost",
+    "hook": "Database and backend, no assembly required",
+    "pitch": "Skip weeks of login and storage setup. nhost gives you a PostgreSQL database, Hasura GraphQL API, auth and file storage out of the box, all open-source. Just spin it up with the CLI and start querying data instantly."
   }
 ]

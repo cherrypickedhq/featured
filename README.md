@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (111)
+## Featured (112)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**nhost/nhost**](https://github.com/nhost/nhost)<br><sub>★ 9.4k · Go</sub> | The Open Source Firebase Alternative with GraphQL. | [Nhost team](https://github.com/nhost) | [Short](https://youtube.com/shorts/0Am4XFgwwtM) · [Reel](https://www.instagram.com/reel/DgZrLBuBpp4/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3lx6rjcz22v) | 2026-12-01 |
 | [**PerryTS/perry**](https://github.com/PerryTS/perry)<br><sub>★ 5.1k · Rust</sub> | A native TypeScript/JavaScript compiler written in Rust. Compiles TypeScript/JavaScript directly to executables using SWC and LLVM. | [Perry team](https://github.com/PerryTS) | [Short](https://youtube.com/shorts/ZBUGKQr2M-Y) · [Reel](https://www.instagram.com/reel/DgZI19wCL0v/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3lggebqsk2g) | 2026-12-01 |
 | [**vstorm-co/pydantic-deepagents**](https://github.com/vstorm-co/pydantic-deepagents)<br><sub>★ 1.1k · Python</sub> | Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi… | [Vstorm team](https://github.com/vstorm-co) | [Short](https://youtube.com/shorts/lG2SBuyZoZM) · [Reel](https://www.instagram.com/reel/DgXovnhBM9I/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3jxiulsbo2p) | 2026-11-30 |
 | [**code-yeongyu/oh-my-openagent**](https://github.com/code-yeongyu/oh-my-openagent)<br><sub>★ 71k · TypeScript</sub> | OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. | [YeonGyu-Kim](https://github.com/code-yeongyu) | [Short](https://youtube.com/shorts/LPNT7icr74A) · [Reel](https://www.instagram.com/reel/DgXGZJ6JxKR/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3jgq5yzkn2l) | 2026-11-30 |
