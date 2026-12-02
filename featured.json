@@ -1822,5 +1822,21 @@
     "slug": "pixijs-pixijs",
     "hook": "Fastest 2D web graphics renderer",
     "pitch": "PixiJS lets you build rich, interactive 2D graphics that run everywhere, using WebGL or WebGPU. Get started instantly with a single CLI command, then drop in sprites, shaders, and more. Perfect for games, data viz, and UI effects 🎨"
+  },
+  {
+    "repo": "Tresjs/tres",
+    "url": "https://github.com/Tresjs/tres",
+    "about": "Declarative ThreeJS using Vue Components",
+    "builder": "Tres team",
+    "builderUrl": "https://github.com/Tresjs",
+    "stars": 3786,
+    "language": "Vue",
+    "youtube": "https://youtube.com/shorts/duZNtYB7P8o",
+    "instagram": "https://www.instagram.com/reel/DgcP95MBubA/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ohnsdpoo2i",
+    "featuredAt": "2026-12-02T09:37:30.272Z",
+    "slug": "tresjs-tres",
+    "hook": "Jensen's jacket doesn't save your 3D scenes",
+    "pitch": "tres lets you write ThreeJS scenes as Vue components, so you describe shapes and Vue handles the rendering. It uses a Vue custom renderer and Vite for instant hot-reload, making 3D development feel native to Vue."
   }
 ]

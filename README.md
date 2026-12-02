@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (114)
+## Featured (115)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**Tresjs/tres**](https://github.com/Tresjs/tres)<br><sub>★ 3.8k · Vue</sub> | Declarative ThreeJS using Vue Components | [Tres team](https://github.com/Tresjs) | [Short](https://youtube.com/shorts/duZNtYB7P8o) · [Reel](https://www.instagram.com/reel/DgcP95MBubA/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ohnsdpoo2i) | 2026-12-02 |
 | [**pixijs/pixijs**](https://github.com/pixijs/pixijs)<br><sub>★ 49k · TypeScript</sub> | The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. | [PixiJS team](https://github.com/pixijs) | [Short](https://youtube.com/shorts/qAqYCUqW9IE) · [Reel](https://www.instagram.com/reel/DgbtuGvhQeL/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3nwwqvs662x) | 2026-12-02 |
 | [**expo/expo**](https://github.com/expo/expo)<br><sub>★ 54k · TypeScript</sub> | An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web. | [Expo team](https://github.com/expo) | [Short](https://youtube.com/shorts/ZYydOY4NeYU) · [Reel](https://www.instagram.com/reel/DgaNgSNSyyB/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3mhxazqas2p) | 2026-12-01 |
 | [**nhost/nhost**](https://github.com/nhost/nhost)<br><sub>★ 9.4k · Go</sub> | The Open Source Firebase Alternative with GraphQL. | [Nhost team](https://github.com/nhost) | [Short](https://youtube.com/shorts/0Am4XFgwwtM) · [Reel](https://www.instagram.com/reel/DgZrLBuBpp4/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3lx6rjcz22v) | 2026-12-01 |
