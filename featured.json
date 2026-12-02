@@ -1838,5 +1838,21 @@
     "slug": "tresjs-tres",
     "hook": "Jensen's jacket doesn't save your 3D scenes",
     "pitch": "tres lets you write ThreeJS scenes as Vue components, so you describe shapes and Vue handles the rendering. It uses a Vue custom renderer and Vite for instant hot-reload, making 3D development feel native to Vue."
+  },
+  {
+    "repo": "nvim-flutter/flutter-tools.nvim",
+    "url": "https://github.com/nvim-flutter/flutter-tools.nvim",
+    "about": "Tools to help create flutter apps in neovim using the native lsp",
+    "builder": "nvim-flutter team",
+    "builderUrl": "https://github.com/nvim-flutter",
+    "stars": 1423,
+    "language": "Lua",
+    "youtube": "https://youtube.com/shorts/VzMujsQK14g",
+    "instagram": "https://www.instagram.com/reel/DgcyTiJhx_6/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3oygpfp6g2f",
+    "featuredAt": "2026-12-02T14:37:32.741Z",
+    "slug": "nvim-flutter-flutter-tools.nvim",
+    "hook": "Deploy a payphone on a Pacific island",
+    "pitch": "Build and debug Flutter and Dart applications directly inside Neovim using the native LSP. Easily run your app with hot reloading, start emulators, view widget guides, and check logs."
   }
 ]
