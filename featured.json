@@ -1806,5 +1806,20 @@
     "slug": "expo-expo",
     "hook": "Universal app framework",
     "pitch": "Build universal native apps using React and JavaScript. It includes the Expo SDK, modules API, router, and CLI so you can easily target Android, iOS, and the web."
+  },
+  {
+    "repo": "pixijs/pixijs",
+    "url": "https://github.com/pixijs/pixijs",
+    "about": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+    "builder": "PixiJS team",
+    "builderUrl": "https://github.com/pixijs",
+    "stars": 48779,
+    "language": "TypeScript",
+    "instagram": "https://www.instagram.com/reel/DgbtuGvhQeL/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3nwwqvs662x",
+    "featuredAt": "2026-12-02T04:38:58.632Z",
+    "slug": "pixijs-pixijs",
+    "hook": "Fastest 2D web graphics renderer",
+    "pitch": "PixiJS lets you build rich, interactive 2D graphics that run everywhere, using WebGL or WebGPU. Get started instantly with a single CLI command, then drop in sprites, shaders, and more. Perfect for games, data viz, and UI effects 🎨"
   }
 ]
