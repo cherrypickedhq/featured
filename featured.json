@@ -1854,5 +1854,21 @@
     "slug": "nvim-flutter-flutter-tools.nvim",
     "hook": "Deploy a payphone on a Pacific island",
     "pitch": "Build and debug Flutter and Dart applications directly inside Neovim using the native LSP. Easily run your app with hot reloading, start emulators, view widget guides, and check logs."
+  },
+  {
+    "repo": "Seafoam-Labs/Shelly-ALPM",
+    "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+    "about": "Pacman alternative for ArchLinux, designed with you in mind.",
+    "builder": "Seafoam Labs team",
+    "builderUrl": "https://github.com/Seafoam-Labs",
+    "stars": 1293,
+    "language": "Zig",
+    "youtube": "https://youtube.com/shorts/g-JZA0gqYn8",
+    "instagram": "https://www.instagram.com/reel/DgeSb56OpDc/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3qhec67ph2x",
+    "featuredAt": "2026-12-03T04:37:33.152Z",
+    "slug": "seafoam-labs-shelly-alpm",
+    "hook": "Arch Linux package manager with GUI",
+    "pitch": "Shelly-ALPM gives Arch Linux a visual front-end while keeping the speed of the native libalpm backend. It pulls in AUR packages and shows PKGBUILD changes with context, so you always know what’s being installed. 🚀"
   }
 ]

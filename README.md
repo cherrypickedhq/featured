@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (116)
+## Featured (117)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**Seafoam-Labs/Shelly-ALPM**](https://github.com/Seafoam-Labs/Shelly-ALPM)<br><sub>★ 1.3k · Zig</sub> | Pacman alternative for ArchLinux, designed with you in mind. | [Seafoam Labs team](https://github.com/Seafoam-Labs) | [Short](https://youtube.com/shorts/g-JZA0gqYn8) · [Reel](https://www.instagram.com/reel/DgeSb56OpDc/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3qhec67ph2x) | 2026-12-03 |
 | [**nvim-flutter/flutter-tools.nvim**](https://github.com/nvim-flutter/flutter-tools.nvim)<br><sub>★ 1.4k · Lua</sub> | Tools to help create flutter apps in neovim using the native lsp | [nvim-flutter team](https://github.com/nvim-flutter) | [Short](https://youtube.com/shorts/VzMujsQK14g) · [Reel](https://www.instagram.com/reel/DgcyTiJhx_6/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3oygpfp6g2f) | 2026-12-02 |
 | [**Tresjs/tres**](https://github.com/Tresjs/tres)<br><sub>★ 3.8k · Vue</sub> | Declarative ThreeJS using Vue Components | [Tres team](https://github.com/Tresjs) | [Short](https://youtube.com/shorts/duZNtYB7P8o) · [Reel](https://www.instagram.com/reel/DgcP95MBubA/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ohnsdpoo2i) | 2026-12-02 |
 | [**pixijs/pixijs**](https://github.com/pixijs/pixijs)<br><sub>★ 49k · TypeScript</sub> | The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer. | [PixiJS team](https://github.com/pixijs) | [Short](https://youtube.com/shorts/qAqYCUqW9IE) · [Reel](https://www.instagram.com/reel/DgbtuGvhQeL/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3nwwqvs662x) | 2026-12-02 |
