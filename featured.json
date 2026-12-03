@@ -1886,5 +1886,21 @@
     "slug": "agalwood-motrix",
     "hook": "Download manager for your PC",
     "pitch": "Motrix is a clean, full-featured download manager for HTTP, FTP, BitTorrent, and magnet links. It features transfer stats, active download tracking, and speed limit controls across Windows, Mac, and Linux."
+  },
+  {
+    "repo": "hovancik/stretchly",
+    "url": "https://github.com/hovancik/stretchly",
+    "about": "The break time reminder app",
+    "builder": "Jan Hovancik",
+    "builderUrl": "https://github.com/hovancik",
+    "stars": 6663,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/q6XELFNN5yI",
+    "instagram": "https://www.instagram.com/reel/DgfXHFlTtlk/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3rivcw6zr2p",
+    "featuredAt": "2026-12-03T14:37:33.200Z",
+    "slug": "hovancik-stretchly",
+    "hook": "Forgot to take a break from the screen?",
+    "pitch": "Stretchly sits in your tray and pops up a short break reminder every few minutes. By default it gives you a 20-second mini break every 10 minutes, so you can stay fresh while you code."
   }
 ]
