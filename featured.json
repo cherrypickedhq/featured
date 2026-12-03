@@ -1870,5 +1870,21 @@
     "slug": "seafoam-labs-shelly-alpm",
     "hook": "Arch Linux package manager with GUI",
     "pitch": "Shelly-ALPM gives Arch Linux a visual front-end while keeping the speed of the native libalpm backend. It pulls in AUR packages and shows PKGBUILD changes with context, so you always know what’s being installed. 🚀"
+  },
+  {
+    "repo": "agalwood/Motrix",
+    "url": "https://github.com/agalwood/Motrix",
+    "about": "A full-featured download manager.",
+    "builder": "Dr_rOot",
+    "builderUrl": "https://github.com/agalwood",
+    "stars": 58707,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/bH8BwBiIitY",
+    "instagram": "https://www.instagram.com/reel/Dge0w4tOC--/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3qy4otuli24",
+    "featuredAt": "2026-12-03T09:37:32.161Z",
+    "slug": "agalwood-motrix",
+    "hook": "Download manager for your PC",
+    "pitch": "Motrix is a clean, full-featured download manager for HTTP, FTP, BitTorrent, and magnet links. It features transfer stats, active download tracking, and speed limit controls across Windows, Mac, and Linux."
   }
 ]
