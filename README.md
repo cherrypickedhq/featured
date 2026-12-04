@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (120)
+## Featured (121)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**tphakala/birdnet-go**](https://github.com/tphakala/birdnet-go)<br><sub>★ 2.5k · Go</sub> | Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi. | [Tomi P. Hakala](https://github.com/tphakala) | [Short](https://youtube.com/shorts/TAP4j5THcBM) · [Reel](https://www.instagram.com/reel/DghZmYhNYhN/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3tim2laow2j) | 2026-12-04 |
 | [**dbeaver/dbeaver**](https://github.com/dbeaver/dbeaver)<br><sub>★ 53k · Java</sub> | Free universal database tool and SQL client | [DBeaver team](https://github.com/dbeaver) | [Short](https://youtube.com/shorts/7uciOCl-3hc) · [Reel](https://www.instagram.com/reel/Dgg3QEHvPwV/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3sxtlzt7z2p) | 2026-12-04 |
 | [**hovancik/stretchly**](https://github.com/hovancik/stretchly)<br><sub>★ 6.7k · JavaScript</sub> | The break time reminder app | [Jan Hovancik](https://github.com/hovancik) | [Short](https://youtube.com/shorts/q6XELFNN5yI) · [Reel](https://www.instagram.com/reel/DgfXHFlTtlk/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3rivcw6zr2p) | 2026-12-03 |
 | [**agalwood/Motrix**](https://github.com/agalwood/Motrix)<br><sub>★ 59k · TypeScript</sub> | A full-featured download manager. | [Dr_rOot](https://github.com/agalwood) | [Short](https://youtube.com/shorts/bH8BwBiIitY) · [Reel](https://www.instagram.com/reel/Dge0w4tOC--/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3qy4otuli24) | 2026-12-03 |

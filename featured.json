@@ -1918,5 +1918,21 @@
     "slug": "dbeaver-dbeaver",
     "hook": "One tool for all your databases",
     "pitch": "DBeaver lets you connect to 350+ databases with a single click, browse schemas, run SQL and even get AI-powered query suggestions. It’s a free, open-source tool that makes data exploration painless for developers and analysts."
+  },
+  {
+    "repo": "tphakala/birdnet-go",
+    "url": "https://github.com/tphakala/birdnet-go",
+    "about": "Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi.",
+    "builder": "Tomi P. Hakala",
+    "builderUrl": "https://github.com/tphakala",
+    "stars": 2475,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/TAP4j5THcBM",
+    "instagram": "https://www.instagram.com/reel/DghZmYhNYhN/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3tim2laow2j",
+    "featuredAt": "2026-12-04T09:37:30.247Z",
+    "slug": "tphakala-birdnet-go",
+    "hook": "Hear every bird and bat outside.",
+    "pitch": "A self-hosted AI sound monitor that runs 24/7 on a Raspberry Pi, listening to local mics or RTSP streams. It ships with an in-app model gallery and live spectrograms, so you can see birds and bats in real time."
   }
 ]
