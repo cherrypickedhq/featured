@@ -1934,5 +1934,21 @@
     "slug": "tphakala-birdnet-go",
     "hook": "Hear every bird and bat outside.",
     "pitch": "A self-hosted AI sound monitor that runs 24/7 on a Raspberry Pi, listening to local mics or RTSP streams. It ships with an in-app model gallery and live spectrograms, so you can see birds and bats in real time."
+  },
+  {
+    "repo": "tianma-if/edgeever",
+    "url": "https://github.com/tianma-if/edgeever",
+    "about": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+    "builder": "tianma-if",
+    "builderUrl": "https://github.com/tianma-if",
+    "stars": 3531,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/RKzyH2fAb5g",
+    "instagram": "https://www.instagram.com/reel/Dgh75WFMlaG/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3tze4mgm22h",
+    "featuredAt": "2026-12-04T14:37:32.841Z",
+    "slug": "tianma-if-edgeever",
+    "hook": "Notes that sync everywhere, no waiting",
+    "pitch": "A modern note-taking workspace that syncs instantly across devices and runs for free on Cloudflare or Docker. Rich notes include tables, mind maps, and a web clipper, plus built-in AI agents."
   }
 ]
