@@ -1902,5 +1902,21 @@
     "slug": "hovancik-stretchly",
     "hook": "Forgot to take a break from the screen?",
     "pitch": "Stretchly sits in your tray and pops up a short break reminder every few minutes. By default it gives you a 20-second mini break every 10 minutes, so you can stay fresh while you code."
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "url": "https://github.com/dbeaver/dbeaver",
+    "about": "Free universal database tool and SQL client",
+    "builder": "DBeaver team",
+    "builderUrl": "https://github.com/dbeaver",
+    "stars": 52514,
+    "language": "Java",
+    "youtube": "https://youtube.com/shorts/7uciOCl-3hc",
+    "instagram": "https://www.instagram.com/reel/Dgg3QEHvPwV/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3sxtlzt7z2p",
+    "featuredAt": "2026-12-04T04:37:43.662Z",
+    "slug": "dbeaver-dbeaver",
+    "hook": "One tool for all your databases",
+    "pitch": "DBeaver lets you connect to 350+ databases with a single click, browse schemas, run SQL and even get AI-powered query suggestions. It’s a free, open-source tool that makes data exploration painless for developers and analysts."
   }
 ]
