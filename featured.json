@@ -1966,5 +1966,21 @@
     "slug": "git-cola-git-cola",
     "hook": "Clear visual Git history on any computer",
     "pitch": "A free Git GUI that draws your commit graph with branches and merges, letting you drag to reorder. One click stages changes, and it runs on Python 3.9+ using QtPy so you can pick PyQt5, PyQt6 or PySide2. 🎯"
+  },
+  {
+    "repo": "sabnzbd/sabnzbd",
+    "url": "https://github.com/sabnzbd/sabnzbd",
+    "about": "SABnzbd - The automated Usenet download tool",
+    "builder": "SABnzbd team",
+    "builderUrl": "https://github.com/sabnzbd",
+    "stars": 3195,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/Qn5V9MxVyBo",
+    "instagram": "https://www.instagram.com/reel/Dgj-YP5uEuv/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3vz2jafc52i",
+    "featuredAt": "2026-12-05T09:37:45.317Z",
+    "slug": "sabnzbd-sabnzbd",
+    "hook": "Automate every Usenet download",
+    "pitch": "Add an .nzb file and let sabnzbd download, verify, repair and extract it all without you lifting a finger. It’s a free, Python-based binary newsreader that keeps Usenet simple and hands-free. 🚀"
   }
 ]

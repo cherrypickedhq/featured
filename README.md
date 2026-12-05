@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (123)
+## Featured (124)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**sabnzbd/sabnzbd**](https://github.com/sabnzbd/sabnzbd)<br><sub>★ 3.2k · Python</sub> | SABnzbd - The automated Usenet download tool | [SABnzbd team](https://github.com/sabnzbd) | [Short](https://youtube.com/shorts/Qn5V9MxVyBo) · [Reel](https://www.instagram.com/reel/Dgj-YP5uEuv/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3vz2jafc52i) | 2026-12-05 |
 | [**git-cola/git-cola**](https://github.com/git-cola/git-cola)<br><sub>★ 2.6k · Python</sub> | git-cola: The highly caffeinated Git GUI | [git-cola team](https://github.com/git-cola) | [Short](https://youtube.com/shorts/DjLLDpmttYA) · [Reel](https://www.instagram.com/reel/DgjcCcsKuzD/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3vich2liz2o) | 2026-12-05 |
 | [**tianma-if/edgeever**](https://github.com/tianma-if/edgeever)<br><sub>★ 3.5k · TypeScript</sub> | AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), we… | [tianma-if](https://github.com/tianma-if) | [Short](https://youtube.com/shorts/RKzyH2fAb5g) · [Reel](https://www.instagram.com/reel/Dgh75WFMlaG/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3tze4mgm22h) | 2026-12-04 |
 | [**tphakala/birdnet-go**](https://github.com/tphakala/birdnet-go)<br><sub>★ 2.5k · Go</sub> | Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi. | [Tomi P. Hakala](https://github.com/tphakala) | [Short](https://youtube.com/shorts/TAP4j5THcBM) · [Reel](https://www.instagram.com/reel/DghZmYhNYhN/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3tim2laow2j) | 2026-12-04 |
