@@ -1950,5 +1950,21 @@
     "slug": "tianma-if-edgeever",
     "hook": "Notes that sync everywhere, no waiting",
     "pitch": "A modern note-taking workspace that syncs instantly across devices and runs for free on Cloudflare or Docker. Rich notes include tables, mind maps, and a web clipper, plus built-in AI agents."
+  },
+  {
+    "repo": "git-cola/git-cola",
+    "url": "https://github.com/git-cola/git-cola",
+    "about": "git-cola: The highly caffeinated Git GUI",
+    "builder": "git-cola team",
+    "builderUrl": "https://github.com/git-cola",
+    "stars": 2589,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/DjLLDpmttYA",
+    "instagram": "https://www.instagram.com/reel/DgjcCcsKuzD/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3vich2liz2o",
+    "featuredAt": "2026-12-05T04:37:28.942Z",
+    "slug": "git-cola-git-cola",
+    "hook": "Clear visual Git history on any computer",
+    "pitch": "A free Git GUI that draws your commit graph with branches and merges, letting you drag to reorder. One click stages changes, and it runs on Python 3.9+ using QtPy so you can pick PyQt5, PyQt6 or PySide2. 🎯"
   }
 ]
