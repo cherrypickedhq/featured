@@ -1982,5 +1982,21 @@
     "slug": "sabnzbd-sabnzbd",
     "hook": "Automate every Usenet download",
     "pitch": "Add an .nzb file and let sabnzbd download, verify, repair and extract it all without you lifting a finger. It’s a free, Python-based binary newsreader that keeps Usenet simple and hands-free. 🚀"
+  },
+  {
+    "repo": "OpenWhispr/openwhispr",
+    "url": "https://github.com/OpenWhispr/openwhispr",
+    "about": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
+    "builder": "OpenWhispr team",
+    "builderUrl": "https://github.com/OpenWhispr",
+    "stars": 12133,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/58axdQDmoaY",
+    "instagram": "https://www.instagram.com/reel/DgkgrqKNhEJ/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3wjt3mr7n2p",
+    "featuredAt": "2026-12-05T14:37:29.002Z",
+    "slug": "openwhispr-openwhispr",
+    "hook": "Speak and type without leaving your screen",
+    "pitch": "Turn your voice into text instantly with a global hotkey. It can dictate into any app, transcribe meetings live, and keeps everything on-device for privacy. Free and open source."
   }
 ]
