@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (127)
+## Featured (128)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**termux/termux-app**](https://github.com/termux/termux-app)<br><sub>★ 66k · Java</sub> | Termux - a terminal emulator application for Android OS extendible by variety of packages. | [Termux team](https://github.com/termux) | [Short](https://youtube.com/shorts/XKY4rXx_Z0o) · [Reel](https://www.instagram.com/reel/DgnFfoEhigY/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3z2c4olho2v) | 2026-12-06 |
 | [**coollabsio/coolify**](https://github.com/coollabsio/coolify)<br><sub>★ 66k · PHP</sub> | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack… | [coolLabs team](https://github.com/coollabsio) | [Short](https://youtube.com/shorts/Kroi405CrnE) · [Reel](https://www.instagram.com/reel/DgmjJuMBwK4/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3yjjhxpqm2v) | 2026-12-06 |
 | [**ntop/ntopng**](https://github.com/ntop/ntopng)<br><sub>★ 8.4k · Lua</sub> | Web-based Traffic and Cybersecurity Network Traffic Monitoring | [ntop team](https://github.com/ntop) | [Short](https://youtube.com/shorts/cdw_xMn655g) · [Reel](https://www.instagram.com/reel/DgmA0WGPA8A/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3xyqz3eeu2r) | 2026-12-06 |
 | [**OpenWhispr/openwhispr**](https://github.com/OpenWhispr/openwhispr)<br><sub>★ 12k · JavaScript</sub> | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. | [OpenWhispr team](https://github.com/OpenWhispr) | [Short](https://youtube.com/shorts/58axdQDmoaY) · [Reel](https://www.instagram.com/reel/DgkgrqKNhEJ/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3wjt3mr7n2p) | 2026-12-05 |

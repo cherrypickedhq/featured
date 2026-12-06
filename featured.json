@@ -2030,5 +2030,21 @@
     "slug": "coollabsio-coolify",
     "hook": "Self-hosted app deployment made simple",
     "pitch": "Coolify lets you run a full PaaS on your own server. With a single dashboard you can one-click deploy any app, database or service and get automatic HTTPS. It’s open source and works on a VPS, Raspberry Pi or even an old laptop. 🚀"
+  },
+  {
+    "repo": "termux/termux-app",
+    "url": "https://github.com/termux/termux-app",
+    "about": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+    "builder": "Termux team",
+    "builderUrl": "https://github.com/termux",
+    "stars": 65649,
+    "language": "Java",
+    "youtube": "https://youtube.com/shorts/XKY4rXx_Z0o",
+    "instagram": "https://www.instagram.com/reel/DgnFfoEhigY/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3z2c4olho2v",
+    "featuredAt": "2026-12-06T14:37:36.084Z",
+    "slug": "termux-termux-app",
+    "hook": "Linux terminal on your Android phone",
+    "pitch": "Get a real Linux terminal on your Android device without rooting. Install from F-Droid or GitHub and add optional plugins like Termux:API for camera and automation."
   }
 ]
