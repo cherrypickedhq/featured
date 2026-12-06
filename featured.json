@@ -2014,5 +2014,21 @@
     "slug": "ntop-ntopng",
     "hook": "See every device on your network",
     "pitch": "ntopng is a free web-based dashboard that visualizes all network traffic instantly, showing each flow without any setup. It ships pre-built packages for Debian/Ubuntu, CentOS and more, so you can start monitoring right away."
+  },
+  {
+    "repo": "coollabsio/coolify",
+    "url": "https://github.com/coollabsio/coolify",
+    "about": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+    "builder": "coolLabs team",
+    "builderUrl": "https://github.com/coollabsio",
+    "stars": 66451,
+    "language": "PHP",
+    "youtube": "https://youtube.com/shorts/Kroi405CrnE",
+    "instagram": "https://www.instagram.com/reel/DgmjJuMBwK4/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3yjjhxpqm2v",
+    "featuredAt": "2026-12-06T09:37:32.886Z",
+    "slug": "coollabsio-coolify",
+    "hook": "Self-hosted app deployment made simple",
+    "pitch": "Coolify lets you run a full PaaS on your own server. With a single dashboard you can one-click deploy any app, database or service and get automatic HTTPS. It’s open source and works on a VPS, Raspberry Pi or even an old laptop. 🚀"
   }
 ]

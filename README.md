@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (126)
+## Featured (127)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**coollabsio/coolify**](https://github.com/coollabsio/coolify)<br><sub>★ 66k · PHP</sub> | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack… | [coolLabs team](https://github.com/coollabsio) | [Short](https://youtube.com/shorts/Kroi405CrnE) · [Reel](https://www.instagram.com/reel/DgmjJuMBwK4/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3yjjhxpqm2v) | 2026-12-06 |
 | [**ntop/ntopng**](https://github.com/ntop/ntopng)<br><sub>★ 8.4k · Lua</sub> | Web-based Traffic and Cybersecurity Network Traffic Monitoring | [ntop team](https://github.com/ntop) | [Short](https://youtube.com/shorts/cdw_xMn655g) · [Reel](https://www.instagram.com/reel/DgmA0WGPA8A/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3xyqz3eeu2r) | 2026-12-06 |
 | [**OpenWhispr/openwhispr**](https://github.com/OpenWhispr/openwhispr)<br><sub>★ 12k · JavaScript</sub> | Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. | [OpenWhispr team](https://github.com/OpenWhispr) | [Short](https://youtube.com/shorts/58axdQDmoaY) · [Reel](https://www.instagram.com/reel/DgkgrqKNhEJ/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3wjt3mr7n2p) | 2026-12-05 |
 | [**sabnzbd/sabnzbd**](https://github.com/sabnzbd/sabnzbd)<br><sub>★ 3.2k · Python</sub> | SABnzbd - The automated Usenet download tool | [SABnzbd team](https://github.com/sabnzbd) | [Short](https://youtube.com/shorts/Qn5V9MxVyBo) · [Reel](https://www.instagram.com/reel/Dgj-YP5uEuv/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3vz2jafc52i) | 2026-12-05 |
