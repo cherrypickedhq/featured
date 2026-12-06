@@ -1998,5 +1998,21 @@
     "slug": "openwhispr-openwhispr",
     "hook": "Speak and type without leaving your screen",
     "pitch": "Turn your voice into text instantly with a global hotkey. It can dictate into any app, transcribe meetings live, and keeps everything on-device for privacy. Free and open source."
+  },
+  {
+    "repo": "ntop/ntopng",
+    "url": "https://github.com/ntop/ntopng",
+    "about": "Web-based Traffic and Cybersecurity Network Traffic Monitoring",
+    "builder": "ntop team",
+    "builderUrl": "https://github.com/ntop",
+    "stars": 8364,
+    "language": "Lua",
+    "youtube": "https://youtube.com/shorts/cdw_xMn655g",
+    "instagram": "https://www.instagram.com/reel/DgmA0WGPA8A/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3xyqz3eeu2r",
+    "featuredAt": "2026-12-06T04:37:31.873Z",
+    "slug": "ntop-ntopng",
+    "hook": "See every device on your network",
+    "pitch": "ntopng is a free web-based dashboard that visualizes all network traffic instantly, showing each flow without any setup. It ships pre-built packages for Debian/Ubuntu, CentOS and more, so you can start monitoring right away."
   }
 ]
