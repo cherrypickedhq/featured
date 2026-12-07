@@ -2062,5 +2062,21 @@
     "slug": "prometheus-prometheus",
     "hook": "Never wonder why services go silent",
     "pitch": "Prometheus watches your servers, pulling metrics every few seconds and firing alerts when thresholds are crossed. Its powerful PromQL lets you query multidimensional data and view real-time graphs on a dashboard."
+  },
+  {
+    "repo": "adminsyspro/proxcenter-ui",
+    "url": "https://github.com/adminsyspro/proxcenter-ui",
+    "about": "ProxCenter is an alternative to VMware vCenter for Proxmox environments. It provides a modern, intuitive web interface to manage multiple Proxmox VE clusters and Proxmox Backup Server instances from a single pane of glass.",
+    "builder": "AdminSys",
+    "builderUrl": "https://github.com/adminsyspro",
+    "stars": 1785,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/aUqgNYmVYac",
+    "instagram": "https://www.instagram.com/reel/DgpH_tAhChb/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n42zyz24te2q",
+    "featuredAt": "2026-12-07T09:37:37.072Z",
+    "slug": "adminsyspro-proxcenter-ui",
+    "hook": "One screen for all Proxmox clusters",
+    "pitch": "A web UI that lets you monitor and manage multiple Proxmox VE clusters from a single pane of glass. It shows health, balances workloads and aggregates alerts, and runs on Docker with a TypeScript codebase."
   }
 ]
