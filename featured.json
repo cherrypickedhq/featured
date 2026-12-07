@@ -2046,5 +2046,21 @@
     "slug": "termux-termux-app",
     "hook": "Linux terminal on your Android phone",
     "pitch": "Get a real Linux terminal on your Android device without rooting. Install from F-Droid or GitHub and add optional plugins like Termux:API for camera and automation."
+  },
+  {
+    "repo": "prometheus/prometheus",
+    "url": "https://github.com/prometheus/prometheus",
+    "about": "The Prometheus monitoring system and time series database.",
+    "builder": "Prometheus team",
+    "builderUrl": "https://github.com/prometheus",
+    "stars": 67843,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/wjw4_9kXSX4",
+    "instagram": "https://www.instagram.com/reel/DgolnXaKnON/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n42ja4ann52x",
+    "featuredAt": "2026-12-07T04:37:31.862Z",
+    "slug": "prometheus-prometheus",
+    "hook": "Never wonder why services go silent",
+    "pitch": "Prometheus watches your servers, pulling metrics every few seconds and firing alerts when thresholds are crossed. Its powerful PromQL lets you query multidimensional data and view real-time graphs on a dashboard."
   }
 ]
