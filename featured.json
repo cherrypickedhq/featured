@@ -2078,5 +2078,21 @@
     "slug": "adminsyspro-proxcenter-ui",
     "hook": "One screen for all Proxmox clusters",
     "pitch": "A web UI that lets you monitor and manage multiple Proxmox VE clusters from a single pane of glass. It shows health, balances workloads and aggregates alerts, and runs on Docker with a TypeScript codebase."
+  },
+  {
+    "repo": "chen08209/FlClash",
+    "url": "https://github.com/chen08209/FlClash",
+    "about": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+    "builder": "chen08209",
+    "builderUrl": "https://github.com/chen08209",
+    "stars": 65339,
+    "language": "Dart",
+    "youtube": "https://youtube.com/shorts/ph-N1ggb6TY",
+    "instagram": "https://www.instagram.com/reel/DgpqRQxMpRP/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n43kqpltjv2r",
+    "featuredAt": "2026-12-07T14:37:29.371Z",
+    "slug": "chen08209-flclash",
+    "hook": "One app for all your proxies",
+    "pitch": "FlClash lets you manage Android, Windows, macOS and Linux proxy connections from a single interface. It shows live stats and supports rule routing with the mihomo core, all without ads. Open-source and built with Dart."
   }
 ]

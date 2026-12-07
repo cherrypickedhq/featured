@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (130)
+## Featured (131)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**chen08209/FlClash**](https://github.com/chen08209/FlClash)<br><sub>★ 65k · Dart</sub> | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | [chen08209](https://github.com/chen08209) | [Short](https://youtube.com/shorts/ph-N1ggb6TY) · [Reel](https://www.instagram.com/reel/DgpqRQxMpRP/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n43kqpltjv2r) | 2026-12-07 |
 | [**adminsyspro/proxcenter-ui**](https://github.com/adminsyspro/proxcenter-ui)<br><sub>★ 1.8k · TypeScript</sub> | ProxCenter is an alternative to VMware vCenter for Proxmox environments. It provides a modern, intuitive web interface to manage multiple P… | [AdminSys](https://github.com/adminsyspro) | [Short](https://youtube.com/shorts/aUqgNYmVYac) · [Reel](https://www.instagram.com/reel/DgpH_tAhChb/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n42zyz24te2q) | 2026-12-07 |
 | [**prometheus/prometheus**](https://github.com/prometheus/prometheus)<br><sub>★ 68k · Go</sub> | The Prometheus monitoring system and time series database. | [Prometheus team](https://github.com/prometheus) | [Short](https://youtube.com/shorts/wjw4_9kXSX4) · [Reel](https://www.instagram.com/reel/DgolnXaKnON/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n42ja4ann52x) | 2026-12-07 |
 | [**termux/termux-app**](https://github.com/termux/termux-app)<br><sub>★ 66k · Java</sub> | Termux - a terminal emulator application for Android OS extendible by variety of packages. | [Termux team](https://github.com/termux) | [Short](https://youtube.com/shorts/XKY4rXx_Z0o) · [Reel](https://www.instagram.com/reel/DgnFfoEhigY/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3z2c4olho2v) | 2026-12-06 |
