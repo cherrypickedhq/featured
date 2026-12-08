@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (132)
+## Featured (133)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**metabrainz/picard**](https://github.com/metabrainz/picard)<br><sub>★ 5.4k · Python</sub> | Picard is a cross-platform music tagger powered by the MusicBrainz database | [MetaBrainz Foundation team](https://github.com/metabrainz) | [Short](https://youtube.com/shorts/gutqHA_uXng) · [Reel](https://www.instagram.com/reel/Dgrs1S4hY_O/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n45kiub77u24) | 2026-12-08 |
 | [**neondeex/atlas-filemanager**](https://github.com/neondeex/atlas-filemanager)<br><sub>★ 343 · Rust</sub> | Atlas — a native, GPU-accelerated, local-first file manager for Windows. Built with Rust and GPUI. | [Emiliano Fernandez](https://github.com/neondeex) | [Short](https://youtube.com/shorts/kjESixBMd80) · [Reel](https://www.instagram.com/reel/DgrKaMNqzsG/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n44zpcxdkm2x) | 2026-12-08 |
 | [**chen08209/FlClash**](https://github.com/chen08209/FlClash)<br><sub>★ 65k · Dart</sub> | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. | [chen08209](https://github.com/chen08209) | [Short](https://youtube.com/shorts/ph-N1ggb6TY) · [Reel](https://www.instagram.com/reel/DgpqRQxMpRP/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n43kqpltjv2r) | 2026-12-07 |
 | [**adminsyspro/proxcenter-ui**](https://github.com/adminsyspro/proxcenter-ui)<br><sub>★ 1.8k · TypeScript</sub> | ProxCenter is an alternative to VMware vCenter for Proxmox environments. It provides a modern, intuitive web interface to manage multiple P… | [AdminSys](https://github.com/adminsyspro) | [Short](https://youtube.com/shorts/aUqgNYmVYac) · [Reel](https://www.instagram.com/reel/DgpH_tAhChb/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n42zyz24te2q) | 2026-12-07 |

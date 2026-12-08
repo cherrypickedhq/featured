@@ -2110,5 +2110,21 @@
     "slug": "neondeex-atlas-filemanager",
     "hook": "Fast Windows file browsing, no lag",
     "pitch": "Atlas draws the UI on the GPU so folders open instantly and scrolling stays smooth, even with huge directories. Use tabs, split panes and instant fuzzy search to zip through files without lag."
+  },
+  {
+    "repo": "metabrainz/picard",
+    "url": "https://github.com/metabrainz/picard",
+    "about": "Picard is a cross-platform music tagger powered by the MusicBrainz database",
+    "builder": "MetaBrainz Foundation team",
+    "builderUrl": "https://github.com/metabrainz",
+    "stars": 5429,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/gutqHA_uXng",
+    "instagram": "https://www.instagram.com/reel/Dgrs1S4hY_O/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n45kiub77u24",
+    "featuredAt": "2026-12-08T09:37:34.416Z",
+    "slug": "metabrainz-picard",
+    "hook": "Fix messy music tags quickly",
+    "pitch": "Picard scans your library, looks up tracks in the MusicBrainz database and writes proper tags. It even uses AcoustID fingerprints to identify files with no metadata, and pulls cover art automatically."
   }
 ]
