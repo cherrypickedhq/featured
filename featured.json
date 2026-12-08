@@ -2094,5 +2094,21 @@
     "slug": "chen08209-flclash",
     "hook": "One app for all your proxies",
     "pitch": "FlClash lets you manage Android, Windows, macOS and Linux proxy connections from a single interface. It shows live stats and supports rule routing with the mihomo core, all without ads. Open-source and built with Dart."
+  },
+  {
+    "repo": "neondeex/atlas-filemanager",
+    "url": "https://github.com/neondeex/atlas-filemanager",
+    "about": "Atlas — a native, GPU-accelerated, local-first file manager for Windows. Built with Rust and GPUI.",
+    "builder": "Emiliano Fernandez",
+    "builderUrl": "https://github.com/neondeex",
+    "stars": 343,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/kjESixBMd80",
+    "instagram": "https://www.instagram.com/reel/DgrKaMNqzsG/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n44zpcxdkm2x",
+    "featuredAt": "2026-12-08T04:37:31.995Z",
+    "slug": "neondeex-atlas-filemanager",
+    "hook": "Fast Windows file browsing, no lag",
+    "pitch": "Atlas draws the UI on the GPU so folders open instantly and scrolling stays smooth, even with huge directories. Use tabs, split panes and instant fuzzy search to zip through files without lag."
   }
 ]
