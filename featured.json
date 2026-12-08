@@ -2126,5 +2126,21 @@
     "slug": "metabrainz-picard",
     "hook": "Fix messy music tags quickly",
     "pitch": "Picard scans your library, looks up tracks in the MusicBrainz database and writes proper tags. It even uses AcoustID fingerprints to identify files with no metadata, and pulls cover art automatically."
+  },
+  {
+    "repo": "Aidoku/Aidoku",
+    "url": "https://github.com/Aidoku/Aidoku",
+    "about": "Manga reading app for iOS, iPadOS, and macOS",
+    "builder": "Aidoku team",
+    "builderUrl": "https://github.com/Aidoku",
+    "stars": 4862,
+    "language": "Swift",
+    "youtube": "https://youtube.com/shorts/kjm1KveeqzU",
+    "instagram": "https://www.instagram.com/reel/DgsPE_ji89O/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4637sfsup2x",
+    "featuredAt": "2026-12-08T14:37:32.973Z",
+    "slug": "aidoku-aidoku",
+    "hook": "One app for all your manga",
+    "pitch": "Aidoku is a free, open-source manga reader for iOS, iPadOS, and macOS. It opens CBZ files, streams services without ads, and syncs progress to trackers like AniList. Perfect for keeping your library in one place."
   }
 ]
