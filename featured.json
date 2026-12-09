@@ -2158,5 +2158,20 @@
     "slug": "pi-hole-pi-hole",
     "hook": "Stop ads on every home device",
     "pitch": "Pi-hole blocks ads across browsers, apps and TVs without extra software. It also caches DNS queries for faster browsing and can act as a DHCP server, keeping every device protected automatically. A lightweight, open-source solution for your network."
+  },
+  {
+    "repo": "lukevella/rallly",
+    "url": "https://github.com/lukevella/rallly",
+    "about": "Rallly is an open-source scheduling and collaboration tool designed to make organizing events and meetings easier.",
+    "builder": "Luke Vella",
+    "builderUrl": "https://github.com/lukevella",
+    "stars": 5404,
+    "language": "TypeScript",
+    "instagram": "https://www.instagram.com/reel/DguRmzXqmPa/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4a2x6dvav2r",
+    "featuredAt": "2026-12-09T09:38:41.721Z",
+    "slug": "lukevella-rallly",
+    "hook": "Stop endless email threads for meeting times",
+    "pitch": "Rallly lets you create date polls and share a link so participants can vote without any account. See everyone's availability on a grid and finalize the best time in seconds."
   }
 ]
