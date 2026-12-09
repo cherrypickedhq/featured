@@ -2173,5 +2173,20 @@
     "slug": "lukevella-rallly",
     "hook": "Stop endless email threads for meeting times",
     "pitch": "Rallly lets you create date polls and share a link so participants can vote without any account. See everyone's availability on a grid and finalize the best time in seconds."
+  },
+  {
+    "repo": "FlaxEngine/FlaxEngine",
+    "url": "https://github.com/FlaxEngine/FlaxEngine",
+    "about": "Flax Engine – multi-platform 3D game engine",
+    "builder": "Flax Engine team",
+    "builderUrl": "https://github.com/FlaxEngine",
+    "stars": 7146,
+    "language": "C++",
+    "instagram": "https://www.instagram.com/reel/Dguz9iFqwAT/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4alqlpnx32k",
+    "featuredAt": "2026-12-09T14:39:15.212Z",
+    "slug": "flaxengine-flaxengine",
+    "hook": "Create 3D games without starting from scratch",
+    "pitch": "FlaxEngine is a free, open-source 3D game engine written in C++ and C#. It lets you edit scenes instantly and runs on Windows, macOS and Linux, so you can see changes right away."
   }
 ]

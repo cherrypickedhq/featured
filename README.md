@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (136)
+## Featured (137)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**FlaxEngine/FlaxEngine**](https://github.com/FlaxEngine/FlaxEngine)<br><sub>★ 7.1k · C++</sub> | Flax Engine – multi-platform 3D game engine | [Flax Engine team](https://github.com/FlaxEngine) | [Reel](https://www.instagram.com/reel/Dguz9iFqwAT/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4alqlpnx32k) | 2026-12-09 |
 | [**lukevella/rallly**](https://github.com/lukevella/rallly)<br><sub>★ 5.4k · TypeScript</sub> | Rallly is an open-source scheduling and collaboration tool designed to make organizing events and meetings easier. | [Luke Vella](https://github.com/lukevella) | [Reel](https://www.instagram.com/reel/DguRmzXqmPa/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4a2x6dvav2r) | 2026-12-09 |
 | [**pi-hole/pi-hole**](https://github.com/pi-hole/pi-hole)<br><sub>★ 62k · Shell</sub> | A black hole for Internet advertisements | [Pi-hole team](https://github.com/pi-hole) | [Short](https://youtube.com/shorts/J2ycPPEt6Zo) · [Reel](https://www.instagram.com/reel/DgtvNVrgMLZ/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n47k5w3qmv2x) | 2026-12-09 |
 | [**Aidoku/Aidoku**](https://github.com/Aidoku/Aidoku)<br><sub>★ 4.9k · Swift</sub> | Manga reading app for iOS, iPadOS, and macOS | [Aidoku team](https://github.com/Aidoku) | [Short](https://youtube.com/shorts/kjm1KveeqzU) · [Reel](https://www.instagram.com/reel/DgsPE_ji89O/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4637sfsup2x) | 2026-12-08 |
