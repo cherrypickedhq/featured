@@ -2142,5 +2142,21 @@
     "slug": "aidoku-aidoku",
     "hook": "One app for all your manga",
     "pitch": "Aidoku is a free, open-source manga reader for iOS, iPadOS, and macOS. It opens CBZ files, streams services without ads, and syncs progress to trackers like AniList. Perfect for keeping your library in one place."
+  },
+  {
+    "repo": "pi-hole/pi-hole",
+    "url": "https://github.com/pi-hole/pi-hole",
+    "about": "A black hole for Internet advertisements",
+    "builder": "Pi-hole team",
+    "builderUrl": "https://github.com/pi-hole",
+    "stars": 62381,
+    "language": "Shell",
+    "youtube": "https://youtube.com/shorts/J2ycPPEt6Zo",
+    "instagram": "https://www.instagram.com/reel/DgtvNVrgMLZ/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n47k5w3qmv2x",
+    "featuredAt": "2026-12-09T04:37:34.744Z",
+    "slug": "pi-hole-pi-hole",
+    "hook": "Stop ads on every home device",
+    "pitch": "Pi-hole blocks ads across browsers, apps and TVs without extra software. It also caches DNS queries for faster browsing and can act as a DHCP server, keeping every device protected automatically. A lightweight, open-source solution for your network."
   }
 ]
