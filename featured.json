@@ -2188,5 +2188,21 @@
     "slug": "flaxengine-flaxengine",
     "hook": "Create 3D games without starting from scratch",
     "pitch": "FlaxEngine is a free, open-source 3D game engine written in C++ and C#. It lets you edit scenes instantly and runs on Windows, macOS and Linux, so you can see changes right away."
+  },
+  {
+    "repo": "frenck/spook",
+    "url": "https://github.com/frenck/spook",
+    "about": "A scary 👻 powerful toolbox 🧰 for Home Assistant 🏡",
+    "builder": "Franck Nijhof",
+    "builderUrl": "https://github.com/frenck",
+    "stars": 2021,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/DSWGllXOxrQ",
+    "instagram": "https://www.instagram.com/reel/DgwUAvvAPMq/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4c2mzeuw42f",
+    "featuredAt": "2026-12-10T04:37:39.546Z",
+    "slug": "frenck-spook",
+    "hook": "Find hidden Home Assistant issues fast",
+    "pitch": "Spook scans your Home Assistant setup, flags broken automations, dead batteries and failing integrations, then shows a health dashboard with scores and repair tips. It’s free, open-source and runs with no YAML needed, so you can fix problems in minutes."
   }
 ]
