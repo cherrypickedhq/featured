@@ -2205,5 +2205,21 @@
     "slug": "frenck-spook",
     "hook": "Find hidden Home Assistant issues fast",
     "pitch": "Spook scans your Home Assistant setup, flags broken automations, dead batteries and failing integrations, then shows a health dashboard with scores and repair tips. It’s free, open-source and runs with no YAML needed, so you can fix problems in minutes."
+  },
+  {
+    "repo": "paperless-ngx/paperless-ngx",
+    "url": "https://github.com/paperless-ngx/paperless-ngx",
+    "about": "A community-supported supercharged document management system: scan, index and archive all your documents",
+    "builder": "paperless-ngx team",
+    "builderUrl": "https://github.com/paperless-ngx",
+    "stars": 49060,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/1WfFgs28_58",
+    "instagram": "https://www.instagram.com/reel/Dgw2VXHMnuL/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4clfc4tml2r",
+    "featuredAt": "2026-12-10T09:37:34.841Z",
+    "slug": "paperless-ngx-paperless-ngx",
+    "hook": "Paper piles on your desk?",
+    "pitch": "paperless-ngx converts your paper stacks into a searchable online archive. It scans each page, extracts text and lets you find files by keyword, and you can spin it up with a single Docker Compose command."
   }
 ]
