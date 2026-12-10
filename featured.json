@@ -2221,5 +2221,21 @@
     "slug": "paperless-ngx-paperless-ngx",
     "hook": "Paper piles on your desk?",
     "pitch": "paperless-ngx converts your paper stacks into a searchable online archive. It scans each page, extracts text and lets you find files by keyword, and you can spin it up with a single Docker Compose command."
+  },
+  {
+    "repo": "OpenSpace/OpenSpace",
+    "url": "https://github.com/OpenSpace/OpenSpace",
+    "about": "This is the official GitHub repository for OpenSpace: an open source astrovisualization project. For instructions on how to build and run OpenSpace, see the Getting Started Guides on the wiki page at http://docs.openspaceproject.com.",
+    "builder": "OpenSpace team",
+    "builderUrl": "https://github.com/OpenSpace",
+    "stars": 1331,
+    "language": "C++",
+    "youtube": "https://youtube.com/shorts/HVB9kdzwPV0",
+    "instagram": "https://www.instagram.com/reel/DgxYqQiMn0p/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4d45r6dtr2h",
+    "featuredAt": "2026-12-10T14:37:31.416Z",
+    "slug": "openspace-openspace",
+    "hook": "Explore the universe from your desk",
+    "pitch": "OpenSpace lets you explore the known universe in an interactive visual tour. Load real mission data on Windows or Linux and share the experience with viewers worldwide 🌌"
   }
 ]
