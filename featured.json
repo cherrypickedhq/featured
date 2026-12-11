@@ -2269,5 +2269,21 @@
     "slug": "nextcloud-spreed",
     "hook": "Quick video calls and screen sharing",
     "pitch": "Nextcloud Talk lets you start audio or video calls, chat, share files and invite participants with a link or password. It also supports screen sharing straight from the app, all open source."
+  },
+  {
+    "repo": "ProtonMail/WebClients",
+    "url": "https://github.com/ProtonMail/WebClients",
+    "about": "Monorepo hosting the proton web clients",
+    "builder": "Proton Mail team",
+    "builderUrl": "https://github.com/ProtonMail",
+    "stars": 5721,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/QnR8krhu6-g",
+    "instagram": "https://www.instagram.com/reel/Dgz9daoB2OY/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4fmmn5sop2x",
+    "featuredAt": "2026-12-11T14:37:33.526Z",
+    "slug": "protonmail-webclients",
+    "hook": "One-command setup for all Proton web apps",
+    "pitch": "WebClients is a TypeScript monorepo that bundles all Proton web services. Clone the repo and run one pnpm install to get every app up and syncing together."
   }
 ]
