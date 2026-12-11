@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (140)
+## Featured (141)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion)<br><sub>★ 78k · TypeScript</sub> | 🎥 Make videos programmatically with React | [Remotion team](https://github.com/remotion-dev) | [Short](https://youtube.com/shorts/Gm-4LPqjHuc) · [Reel](https://www.instagram.com/reel/Dgy4z4FJTkC/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4el42m2dp2j) | 2026-12-11 |
 | [**OpenSpace/OpenSpace**](https://github.com/OpenSpace/OpenSpace)<br><sub>★ 1.3k · C++</sub> | This is the official GitHub repository for OpenSpace: an open source astrovisualization project. For instructions on how to build and run O… | [OpenSpace team](https://github.com/OpenSpace) | [Short](https://youtube.com/shorts/HVB9kdzwPV0) · [Reel](https://www.instagram.com/reel/DgxYqQiMn0p/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4d45r6dtr2h) | 2026-12-10 |
 | [**paperless-ngx/paperless-ngx**](https://github.com/paperless-ngx/paperless-ngx)<br><sub>★ 49k · Python</sub> | A community-supported supercharged document management system: scan, index and archive all your documents | [paperless-ngx team](https://github.com/paperless-ngx) | [Short](https://youtube.com/shorts/1WfFgs28_58) · [Reel](https://www.instagram.com/reel/Dgw2VXHMnuL/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4clfc4tml2r) | 2026-12-10 |
 | [**frenck/spook**](https://github.com/frenck/spook)<br><sub>★ 2k · Python</sub> | A scary 👻 powerful toolbox 🧰 for Home Assistant 🏡 | [Franck Nijhof](https://github.com/frenck) | [Short](https://youtube.com/shorts/DSWGllXOxrQ) · [Reel](https://www.instagram.com/reel/DgwUAvvAPMq/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4c2mzeuw42f) | 2026-12-10 |

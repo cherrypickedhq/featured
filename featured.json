@@ -2237,5 +2237,21 @@
     "slug": "openspace-openspace",
     "hook": "Explore the universe from your desk",
     "pitch": "OpenSpace lets you explore the known universe in an interactive visual tour. Load real mission data on Windows or Linux and share the experience with viewers worldwide 🌌"
+  },
+  {
+    "repo": "remotion-dev/remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "about": "🎥      Make videos programmatically with React",
+    "builder": "Remotion team",
+    "builderUrl": "https://github.com/remotion-dev",
+    "stars": 78324,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/Gm-4LPqjHuc",
+    "instagram": "https://www.instagram.com/reel/Dgy4z4FJTkC/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4el42m2dp2j",
+    "featuredAt": "2026-12-11T04:37:31.804Z",
+    "slug": "remotion-dev-remotion",
+    "hook": "Create videos from React code",
+    "pitch": "Turn your React components into video frames. Run npx create-video@latest to scaffold a project and preview instantly in the browser. It’s free, open-source and lets you animate without learning video software."
   }
 ]
