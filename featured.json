@@ -2253,5 +2253,21 @@
     "slug": "remotion-dev-remotion",
     "hook": "Create videos from React code",
     "pitch": "Turn your React components into video frames. Run npx create-video@latest to scaffold a project and preview instantly in the browser. It’s free, open-source and lets you animate without learning video software."
+  },
+  {
+    "repo": "nextcloud/spreed",
+    "url": "https://github.com/nextcloud/spreed",
+    "about": "🗨️ Nextcloud Talk – chat, video & audio calls for Nextcloud",
+    "builder": "Nextcloud team",
+    "builderUrl": "https://github.com/nextcloud",
+    "stars": 2238,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/pEN_AYl5YdQ",
+    "instagram": "https://www.instagram.com/reel/DgzbIESAQQx/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4f3u6g4w22a",
+    "featuredAt": "2026-12-11T09:37:32.171Z",
+    "slug": "nextcloud-spreed",
+    "hook": "Quick video calls and screen sharing",
+    "pitch": "Nextcloud Talk lets you start audio or video calls, chat, share files and invite participants with a link or password. It also supports screen sharing straight from the app, all open source."
   }
 ]
