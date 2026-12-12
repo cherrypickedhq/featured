@@ -2301,5 +2301,21 @@
     "slug": "vllm-project-vllm",
     "hook": "AI answers taking too long?",
     "pitch": "vllm lets you run large language models with instant streaming responses. It uses PagedAttention to manage memory so many users can share a single GPU, keeping inference cheap and smooth. Perfect for anyone needing low-latency AI serving."
+  },
+  {
+    "repo": "ayghri/i-have-adhd",
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "about": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+    "builder": "Ayoub Ghriss",
+    "builderUrl": "https://github.com/ayghri",
+    "stars": 65863,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/eaoQbB6Jlp8",
+    "instagram": "https://www.instagram.com/reel/Dg1_7aKBmjk/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4hmdgt7sw2x",
+    "featuredAt": "2026-12-12T09:37:36.587Z",
+    "slug": "ayghri-i-have-adhd",
+    "hook": "Long answers that hide the solution?",
+    "pitch": "A Python skill that makes your coding assistant put the answer up front, number each step and finish with a single next action. It cuts the extra talk so you stay focused on what matters."
   }
 ]

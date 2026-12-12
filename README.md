@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (144)
+## Featured (145)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd)<br><sub>★ 66k · Python</sub> | A skill to stop your coding agent from burying the answer. ADHD-friendly output. | [Ayoub Ghriss](https://github.com/ayghri) | [Short](https://youtube.com/shorts/eaoQbB6Jlp8) · [Reel](https://www.instagram.com/reel/Dg1_7aKBmjk/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4hmdgt7sw2x) | 2026-12-12 |
 | [**vllm-project/vllm**](https://github.com/vllm-project/vllm)<br><sub>★ 99k · Python</sub> | A high-throughput and memory-efficient inference and serving engine for LLMs | [vLLM team](https://github.com/vllm-project) | [Short](https://youtube.com/shorts/2n78Xy4O6hM) · [Reel](https://www.instagram.com/reel/Dg1dnm2idHf/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4h3kwjjt62p) | 2026-12-12 |
 | [**ProtonMail/WebClients**](https://github.com/ProtonMail/WebClients)<br><sub>★ 5.7k · TypeScript</sub> | Monorepo hosting the proton web clients | [Proton Mail team](https://github.com/ProtonMail) | [Short](https://youtube.com/shorts/QnR8krhu6-g) · [Reel](https://www.instagram.com/reel/Dgz9daoB2OY/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4fmmn5sop2x) | 2026-12-11 |
 | [**nextcloud/spreed**](https://github.com/nextcloud/spreed)<br><sub>★ 2.2k · JavaScript</sub> | 🗨️ Nextcloud Talk – chat, video & audio calls for Nextcloud | [Nextcloud team](https://github.com/nextcloud) | [Short](https://youtube.com/shorts/pEN_AYl5YdQ) · [Reel](https://www.instagram.com/reel/DgzbIESAQQx/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4f3u6g4w22a) | 2026-12-11 |
