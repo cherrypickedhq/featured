@@ -2317,5 +2317,21 @@
     "slug": "ayghri-i-have-adhd",
     "hook": "Long answers that hide the solution?",
     "pitch": "A Python skill that makes your coding assistant put the answer up front, number each step and finish with a single next action. It cuts the extra talk so you stay focused on what matters."
+  },
+  {
+    "repo": "caddyserver/caddy",
+    "url": "https://github.com/caddyserver/caddy",
+    "about": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+    "builder": "Caddy team",
+    "builderUrl": "https://github.com/caddyserver",
+    "stars": 80167,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/6VmuX5iqOxs",
+    "instagram": "https://www.instagram.com/reel/Dg2iQknISkM/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4i53k3vo62o",
+    "featuredAt": "2026-12-12T14:37:33.662Z",
+    "slug": "caddyserver-caddy",
+    "hook": "No more manual HTTPS setup",
+    "pitch": "Caddy is a fast, extensible Go web server that provisions TLS certificates automatically, so you never touch TLS settings. Just drop a Caddyfile and your site is live, with built-in reverse-proxy and HTTP/3 support."
   }
 ]
