@@ -2285,5 +2285,21 @@
     "slug": "protonmail-webclients",
     "hook": "One-command setup for all Proton web apps",
     "pitch": "WebClients is a TypeScript monorepo that bundles all Proton web services. Clone the repo and run one pnpm install to get every app up and syncing together."
+  },
+  {
+    "repo": "vllm-project/vllm",
+    "url": "https://github.com/vllm-project/vllm",
+    "about": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "builder": "vLLM team",
+    "builderUrl": "https://github.com/vllm-project",
+    "stars": 98583,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/2n78Xy4O6hM",
+    "instagram": "https://www.instagram.com/reel/Dg1dnm2idHf/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4h3kwjjt62p",
+    "featuredAt": "2026-12-12T04:37:29.781Z",
+    "slug": "vllm-project-vllm",
+    "hook": "AI answers taking too long?",
+    "pitch": "vllm lets you run large language models with instant streaming responses. It uses PagedAttention to manage memory so many users can share a single GPU, keeping inference cheap and smooth. Perfect for anyone needing low-latency AI serving."
   }
 ]
