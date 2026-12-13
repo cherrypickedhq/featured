@@ -2333,5 +2333,21 @@
     "slug": "caddyserver-caddy",
     "hook": "No more manual HTTPS setup",
     "pitch": "Caddy is a fast, extensible Go web server that provisions TLS certificates automatically, so you never touch TLS settings. Just drop a Caddyfile and your site is live, with built-in reverse-proxy and HTTP/3 support."
+  },
+  {
+    "repo": "storj/storj",
+    "url": "https://github.com/storj/storj",
+    "about": "Ongoing Storj v3 development. Decentralized cloud object storage that is affordable, easy to use, private, and secure.",
+    "builder": "Storj team",
+    "builderUrl": "https://github.com/storj",
+    "stars": 3286,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/xEApQLcCES4",
+    "instagram": "https://www.instagram.com/reel/Dg4CZdZhkPb/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4jlzsbvq72v",
+    "featuredAt": "2026-12-13T04:37:39.145Z",
+    "slug": "storj-storj",
+    "hook": "Worried your online files aren't safe?",
+    "pitch": "Storj encrypts each file, breaks it into pieces and spreads them across a global network, so only you can retrieve your data. It’s S3-compatible and open source, making secure storage easy for developers."
   }
 ]
