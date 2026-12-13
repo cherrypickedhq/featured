@@ -2362,5 +2362,21 @@
     "slug": "nottelabs-notte",
     "hook": "Turn any website into a scriptable browser",
     "pitch": "Notte is a Python library that lets your AI scripts drive a real Chrome browser with built-in stealth. One line can scrape any page into clean markdown, avoiding detection."
+  },
+  {
+    "repo": "dolthub/doltgresql",
+    "url": "https://github.com/dolthub/doltgresql",
+    "about": "DoltgreSQL - Version Controlled PostgreSQL",
+    "builder": "DoltHub team",
+    "builderUrl": "https://github.com/dolthub",
+    "stars": 2237,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/Q3AVS4LpGEs",
+    "instagram": "https://www.instagram.com/reel/Dg5HDe5BRct/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4knkk5aoa2a",
+    "featuredAt": "2026-12-13T14:37:36.235Z",
+    "slug": "dolthub-doltgresql",
+    "hook": "Database that tracks changes like Git",
+    "pitch": "A PostgreSQL-compatible server that tracks every table change like Git. You can branch, merge, and clone your data, and even spin it up with a one-line install script."
   }
 ]
