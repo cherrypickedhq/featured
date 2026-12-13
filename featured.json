@@ -1079,7 +1079,6 @@
     "builderUrl": "https://github.com/TanStack",
     "stars": 3247,
     "language": "TypeScript",
-    "youtube": "https://youtube.com/shorts/BhzWMdO15xA",
     "instagram": "https://www.instagram.com/reel/DfR3VrHFp03/",
     "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3mzft4rou5p2w",
     "featuredAt": "2026-11-03T12:19:04.402Z",
@@ -1095,7 +1094,6 @@
     "builderUrl": "https://github.com/IceWhaleTech",
     "stars": 37368,
     "language": "Go",
-    "youtube": "https://youtube.com/shorts/a8Jr_6_yGCg",
     "instagram": "https://www.instagram.com/reel/DfSwW4KjQZK/",
     "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3mzgoxyltzg2z",
     "featuredAt": "2026-11-03T20:37:23.265Z",
@@ -1111,7 +1109,6 @@
     "builderUrl": "https://github.com/jxlarrea",
     "stars": 2065,
     "language": "Dart",
-    "youtube": "https://youtube.com/shorts/BZusiyXbVfg",
     "instagram": "https://www.instagram.com/reel/DfUdRozlST4/",
     "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3mzie63s6md2w",
     "featuredAt": "2026-11-04T12:29:11.188Z",
@@ -1884,8 +1881,8 @@
     "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3qy4otuli24",
     "featuredAt": "2026-12-03T09:37:32.161Z",
     "slug": "agalwood-motrix",
-    "hook": "Download manager for your PC",
-    "pitch": "Motrix is a clean, full-featured download manager for HTTP, FTP, BitTorrent, and magnet links. It features transfer stats, active download tracking, and speed limit controls across Windows, Mac, and Linux."
+    "hook": "Never lose downloads when closing browser",
+    "pitch": "Motrix is a free desktop download manager for HTTP, FTP, torrents and magnet links. It uses a SQLite-backed session so your downloads resume after you close the app, and the dashboard shows live progress."
   },
   {
     "repo": "hovancik/stretchly",
