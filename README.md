@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (147)
+## Featured (148)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**nottelabs/notte**](https://github.com/nottelabs/notte)<br><sub>★ 2.1k · Python</sub> | Cloud browser infrastructure and web automation platform for your AI and coding agents | [Notte team](https://github.com/nottelabs) | [Short](https://youtube.com/shorts/e_tOZKU8tII) · [Reel](https://www.instagram.com/reel/Dg4kvnfoZ4F/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4k4seqwci2q) | 2026-12-13 |
 | [**storj/storj**](https://github.com/storj/storj)<br><sub>★ 3.3k · Go</sub> | Ongoing Storj v3 development. Decentralized cloud object storage that is affordable, easy to use, private, and secure. | [Storj team](https://github.com/storj) | [Short](https://youtube.com/shorts/xEApQLcCES4) · [Reel](https://www.instagram.com/reel/Dg4CZdZhkPb/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4jlzsbvq72v) | 2026-12-13 |
 | [**caddyserver/caddy**](https://github.com/caddyserver/caddy)<br><sub>★ 80k · Go</sub> | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | [Caddy team](https://github.com/caddyserver) | [Short](https://youtube.com/shorts/6VmuX5iqOxs) · [Reel](https://www.instagram.com/reel/Dg2iQknISkM/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4i53k3vo62o) | 2026-12-12 |
 | [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd)<br><sub>★ 66k · Python</sub> | A skill to stop your coding agent from burying the answer. ADHD-friendly output. | [Ayoub Ghriss](https://github.com/ayghri) | [Short](https://youtube.com/shorts/eaoQbB6Jlp8) · [Reel](https://www.instagram.com/reel/Dg1_7aKBmjk/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4hmdgt7sw2x) | 2026-12-12 |

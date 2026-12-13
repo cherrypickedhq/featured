@@ -2349,5 +2349,21 @@
     "slug": "storj-storj",
     "hook": "Worried your online files aren't safe?",
     "pitch": "Storj encrypts each file, breaks it into pieces and spreads them across a global network, so only you can retrieve your data. It’s S3-compatible and open source, making secure storage easy for developers."
+  },
+  {
+    "repo": "nottelabs/notte",
+    "url": "https://github.com/nottelabs/notte",
+    "about": "Cloud browser infrastructure and web automation platform for your AI and coding agents",
+    "builder": "Notte team",
+    "builderUrl": "https://github.com/nottelabs",
+    "stars": 2114,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/e_tOZKU8tII",
+    "instagram": "https://www.instagram.com/reel/Dg4kvnfoZ4F/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4k4seqwci2q",
+    "featuredAt": "2026-12-13T09:37:45.321Z",
+    "slug": "nottelabs-notte",
+    "hook": "Turn any website into a scriptable browser",
+    "pitch": "Notte is a Python library that lets your AI scripts drive a real Chrome browser with built-in stealth. One line can scrape any page into clean markdown, avoiding detection."
   }
 ]
