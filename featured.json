@@ -2396,5 +2396,21 @@
     "slug": "redis-redis",
     "hook": "Instant data access for any app",
     "pitch": "Redis keeps data in memory for sub-millisecond reads, so your app fetches items instantly without DB lag. It also bundles queues and full-text search, letting you replace multiple services with one fast, open-source store. 🚀"
+  },
+  {
+    "repo": "docling-project/docling",
+    "url": "https://github.com/docling-project/docling",
+    "about": "Get your documents ready for gen AI",
+    "builder": "Docling Project team",
+    "builderUrl": "https://github.com/docling-project",
+    "stars": 71820,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/DEbVFejNQy4",
+    "instagram": "https://www.instagram.com/reel/Dg7Jg0chbX0/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4mnaw3sn22j",
+    "featuredAt": "2026-12-14T09:37:34.034Z",
+    "slug": "docling-project-docling",
+    "hook": "Stop endless PDF copy-paste",
+    "pitch": "Tired of copy-pasting PDFs? docling lets you convert PDFs, DOCX, webpages and more to tidy markdown with a single command. It's a free, Python-based tool that fits right into your AI workflow."
   }
 ]
