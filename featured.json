@@ -2380,5 +2380,20 @@
     "slug": "dolthub-doltgresql",
     "hook": "Database that tracks changes like Git",
     "pitch": "A PostgreSQL-compatible server that tracks every table change like Git. You can branch, merge, and clone your data, and even spin it up with a one-line install script."
+  },
+  {
+    "repo": "redis/redis",
+    "url": "https://github.com/redis/redis",
+    "about": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+    "builder": "Redis team",
+    "builderUrl": "https://github.com/redis",
+    "stars": 77997,
+    "language": "C",
+    "youtube": "https://youtube.com/shorts/rr0HVB0r3kc",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4m4hdrzu32p",
+    "featuredAt": "2026-12-14T04:37:29.293Z",
+    "slug": "redis-redis",
+    "hook": "Instant data access for any app",
+    "pitch": "Redis keeps data in memory for sub-millisecond reads, so your app fetches items instantly without DB lag. It also bundles queues and full-text search, letting you replace multiple services with one fast, open-source store. 🚀"
   }
 ]
