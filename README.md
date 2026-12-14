@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (151)
+## Featured (152)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**dani-garcia/vaultwarden**](https://github.com/dani-garcia/vaultwarden)<br><sub>★ 72k · Rust</sub> | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs | [Daniel García](https://github.com/dani-garcia) | [Short](https://youtube.com/shorts/n1gjn941pYk) · [Reel](https://www.instagram.com/reel/Dg7r1yButvE/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4n5ze4b2p2f) | 2026-12-14 |
 | [**docling-project/docling**](https://github.com/docling-project/docling)<br><sub>★ 72k · Python</sub> | Get your documents ready for gen AI | [Docling Project team](https://github.com/docling-project) | [Short](https://youtube.com/shorts/DEbVFejNQy4) · [Reel](https://www.instagram.com/reel/Dg7Jg0chbX0/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4mnaw3sn22j) | 2026-12-14 |
 | [**redis/redis**](https://github.com/redis/redis)<br><sub>★ 78k · C</sub> | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data str… | [Redis team](https://github.com/redis) | [Short](https://youtube.com/shorts/rr0HVB0r3kc) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4m4hdrzu32p) | 2026-12-14 |
 | [**dolthub/doltgresql**](https://github.com/dolthub/doltgresql)<br><sub>★ 2.2k · Go</sub> | DoltgreSQL - Version Controlled PostgreSQL | [DoltHub team](https://github.com/dolthub) | [Short](https://youtube.com/shorts/Q3AVS4LpGEs) · [Reel](https://www.instagram.com/reel/Dg5HDe5BRct/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4knkk5aoa2a) | 2026-12-13 |

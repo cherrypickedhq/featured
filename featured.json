@@ -2412,5 +2412,21 @@
     "slug": "docling-project-docling",
     "hook": "Stop endless PDF copy-paste",
     "pitch": "Tired of copy-pasting PDFs? docling lets you convert PDFs, DOCX, webpages and more to tidy markdown with a single command. It's a free, Python-based tool that fits right into your AI workflow."
+  },
+  {
+    "repo": "dani-garcia/vaultwarden",
+    "url": "https://github.com/dani-garcia/vaultwarden",
+    "about": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+    "builder": "Daniel García",
+    "builderUrl": "https://github.com/dani-garcia",
+    "stars": 72429,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/n1gjn941pYk",
+    "instagram": "https://www.instagram.com/reel/Dg7r1yButvE/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4n5ze4b2p2f",
+    "featuredAt": "2026-12-14T14:37:31.541Z",
+    "slug": "dani-garcia-vaultwarden",
+    "hook": "Self-hosted password manager, no heavy setup",
+    "pitch": "A lightweight Bitwarden-compatible server written in Rust. Run it with a single Docker command and use your existing Bitwarden apps without the official heavyweight service. Open-source and easy to self-host."
   }
 ]
