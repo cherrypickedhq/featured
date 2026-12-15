@@ -2446,5 +2446,21 @@
     "slug": "mitmproxy-mitmproxy",
     "hook": "Inspect any website's traffic live",
     "pitch": "mitmproxy lets you intercept and inspect HTTP, HTTP/2 and WebSocket traffic right from your console. It works with SSL/TLS, so you can see encrypted requests and responses in real time. Perfect for debugging or security testing."
+  },
+  {
+    "repo": "wazuh/wazuh-docker",
+    "url": "https://github.com/wazuh/wazuh-docker",
+    "about": "Wazuh - Docker containers",
+    "builder": "Wazuh team",
+    "builderUrl": "https://github.com/wazuh",
+    "stars": 1221,
+    "language": "Shell",
+    "youtube": "https://youtube.com/shorts/m5PZ3N0WXbA",
+    "instagram": "https://www.instagram.com/reel/Dg9uTpHoqRO/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4p5psa4jo2n",
+    "featuredAt": "2026-12-15T09:37:32.136Z",
+    "slug": "wazuh-wazuh-docker",
+    "hook": "Worried about missing server security alerts?",
+    "pitch": "Deploy the full Wazuh security suite with a single Docker Compose command. It includes manager, dashboard and OpenSearch, and keeps data persistent across restarts, so you catch threats instantly."
   }
 ]

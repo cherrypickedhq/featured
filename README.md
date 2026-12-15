@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (153)
+## Featured (154)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**wazuh/wazuh-docker**](https://github.com/wazuh/wazuh-docker)<br><sub>★ 1.2k · Shell</sub> | Wazuh - Docker containers | [Wazuh team](https://github.com/wazuh) | [Short](https://youtube.com/shorts/m5PZ3N0WXbA) · [Reel](https://www.instagram.com/reel/Dg9uTpHoqRO/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4p5psa4jo2n) | 2026-12-15 |
 | [**mitmproxy/mitmproxy**](https://github.com/mitmproxy/mitmproxy)<br><sub>★ 48k · Python</sub> | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | [mitmproxy team](https://github.com/mitmproxy) | [Short](https://youtube.com/shorts/n9-sjukfqoY) · [Reel](https://www.instagram.com/reel/Dg9L-HasU-B/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4omxhre2g2i) | 2026-12-15 |
 | [**dani-garcia/vaultwarden**](https://github.com/dani-garcia/vaultwarden)<br><sub>★ 72k · Rust</sub> | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs | [Daniel García](https://github.com/dani-garcia) | [Short](https://youtube.com/shorts/n1gjn941pYk) · [Reel](https://www.instagram.com/reel/Dg7r1yButvE/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4n5ze4b2p2f) | 2026-12-14 |
 | [**docling-project/docling**](https://github.com/docling-project/docling)<br><sub>★ 72k · Python</sub> | Get your documents ready for gen AI | [Docling Project team](https://github.com/docling-project) | [Short](https://youtube.com/shorts/DEbVFejNQy4) · [Reel](https://www.instagram.com/reel/Dg7Jg0chbX0/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4mnaw3sn22j) | 2026-12-14 |
