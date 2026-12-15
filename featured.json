@@ -2462,5 +2462,21 @@
     "slug": "wazuh-wazuh-docker",
     "hook": "Worried about missing server security alerts?",
     "pitch": "Deploy the full Wazuh security suite with a single Docker Compose command. It includes manager, dashboard and OpenSearch, and keeps data persistent across restarts, so you catch threats instantly."
+  },
+  {
+    "repo": "silverbulletmd/silverbullet",
+    "url": "https://github.com/silverbulletmd/silverbullet",
+    "about": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
+    "builder": "SilverBullet team",
+    "builderUrl": "https://github.com/silverbulletmd",
+    "stars": 6793,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/vg66okUS0Y0",
+    "instagram": "https://www.instagram.com/reel/Dg-QpUUSk2W/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4poiin5ft2r",
+    "featuredAt": "2026-12-15T14:37:35.727Z",
+    "slug": "silverbulletmd-silverbullet",
+    "hook": "Keep notes and docs in sync",
+    "pitch": "A markdown-first knowledge base that syncs instantly and stores everything as plain files. It runs a TypeScript client on CodeMirror 6 and a Rust server, letting you add Lua scripts to turn notes into tiny apps."
   }
 ]
