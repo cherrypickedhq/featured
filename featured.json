@@ -2430,5 +2430,21 @@
     "slug": "dani-garcia-vaultwarden",
     "hook": "Self-hosted password manager, no heavy setup",
     "pitch": "A lightweight Bitwarden-compatible server written in Rust. Run it with a single Docker command and use your existing Bitwarden apps without the official heavyweight service. Open-source and easy to self-host."
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "url": "https://github.com/mitmproxy/mitmproxy",
+    "about": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+    "builder": "mitmproxy team",
+    "builderUrl": "https://github.com/mitmproxy",
+    "stars": 47593,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/n9-sjukfqoY",
+    "instagram": "https://www.instagram.com/reel/Dg9L-HasU-B/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4omxhre2g2i",
+    "featuredAt": "2026-12-15T04:37:30.781Z",
+    "slug": "mitmproxy-mitmproxy",
+    "hook": "Inspect any website's traffic live",
+    "pitch": "mitmproxy lets you intercept and inspect HTTP, HTTP/2 and WebSocket traffic right from your console. It works with SSL/TLS, so you can see encrypted requests and responses in real time. Perfect for debugging or security testing."
   }
 ]
