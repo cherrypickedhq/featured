@@ -2494,5 +2494,21 @@
     "slug": "bevyengine-bevy",
     "hook": "Create games without a heavy engine",
     "pitch": "Bevy is a data-driven game engine written in Rust, offering a full 2D and 3D feature set with a simple Entity Component System. You can spin up a window with just a few lines and enjoy fast compile times for rapid iteration."
+  },
+  {
+    "repo": "jestjs/jest",
+    "url": "https://github.com/jestjs/jest",
+    "about": "Delightful JavaScript Testing.",
+    "builder": "Jest team",
+    "builderUrl": "https://github.com/jestjs",
+    "stars": 45460,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/kX0jqTHedkA",
+    "instagram": "https://www.instagram.com/reel/DhATHU_zftp/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4ro6s67bm2o",
+    "featuredAt": "2026-12-16T09:37:34.391Z",
+    "slug": "jestjs-jest",
+    "hook": "Fast, automatic JavaScript testing",
+    "pitch": "Jest gives you fast, automatic test runs every time you save, only re-testing files that changed. It also supports snapshot testing to track object changes without extra setup."
   }
 ]
