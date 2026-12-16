@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (155)
+## Featured (156)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**bevyengine/bevy**](https://github.com/bevyengine/bevy)<br><sub>★ 50k · Rust</sub> | A refreshingly simple data-driven game engine built in Rust | [Bevy Engine team](https://github.com/bevyengine) | [Short](https://youtube.com/shorts/SGyZ64nUcYk) · [Reel](https://www.instagram.com/reel/Dg_wxYHB2uz/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4r5gbrasi2e) | 2026-12-16 |
 | [**silverbulletmd/silverbullet**](https://github.com/silverbulletmd/silverbullet)<br><sub>★ 6.8k · TypeScript</sub> | The malleable knowledge base for you and your team. Powered by Markdown and Lua. | [SilverBullet team](https://github.com/silverbulletmd) | [Short](https://youtube.com/shorts/vg66okUS0Y0) · [Reel](https://www.instagram.com/reel/Dg-QpUUSk2W/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4poiin5ft2r) | 2026-12-15 |
 | [**wazuh/wazuh-docker**](https://github.com/wazuh/wazuh-docker)<br><sub>★ 1.2k · Shell</sub> | Wazuh - Docker containers | [Wazuh team](https://github.com/wazuh) | [Short](https://youtube.com/shorts/m5PZ3N0WXbA) · [Reel](https://www.instagram.com/reel/Dg9uTpHoqRO/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4p5psa4jo2n) | 2026-12-15 |
 | [**mitmproxy/mitmproxy**](https://github.com/mitmproxy/mitmproxy)<br><sub>★ 48k · Python</sub> | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | [mitmproxy team](https://github.com/mitmproxy) | [Short](https://youtube.com/shorts/n9-sjukfqoY) · [Reel](https://www.instagram.com/reel/Dg9L-HasU-B/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4omxhre2g2i) | 2026-12-15 |

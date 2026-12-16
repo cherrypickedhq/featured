@@ -2478,5 +2478,21 @@
     "slug": "silverbulletmd-silverbullet",
     "hook": "Keep notes and docs in sync",
     "pitch": "A markdown-first knowledge base that syncs instantly and stores everything as plain files. It runs a TypeScript client on CodeMirror 6 and a Rust server, letting you add Lua scripts to turn notes into tiny apps."
+  },
+  {
+    "repo": "bevyengine/bevy",
+    "url": "https://github.com/bevyengine/bevy",
+    "about": "A refreshingly simple data-driven game engine built in Rust",
+    "builder": "Bevy Engine team",
+    "builderUrl": "https://github.com/bevyengine",
+    "stars": 50401,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/SGyZ64nUcYk",
+    "instagram": "https://www.instagram.com/reel/Dg_wxYHB2uz/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4r5gbrasi2e",
+    "featuredAt": "2026-12-16T04:37:34.112Z",
+    "slug": "bevyengine-bevy",
+    "hook": "Create games without a heavy engine",
+    "pitch": "Bevy is a data-driven game engine written in Rust, offering a full 2D and 3D feature set with a simple Entity Component System. You can spin up a window with just a few lines and enjoy fast compile times for rapid iteration."
   }
 ]
