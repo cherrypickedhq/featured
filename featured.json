@@ -2510,5 +2510,21 @@
     "slug": "jestjs-jest",
     "hook": "Fast, automatic JavaScript testing",
     "pitch": "Jest gives you fast, automatic test runs every time you save, only re-testing files that changed. It also supports snapshot testing to track object changes without extra setup."
+  },
+  {
+    "repo": "mock-server/mockserver-monorepo",
+    "url": "https://github.com/mock-server/mockserver-monorepo",
+    "about": "MockServer is an HTTP(S) mock server and proxy for testing that lets you mock APIs, inspect and modify live traffic, and inject failures. It supports HTTP/1.1, HTTP/2, gRPC, WebSockets, TCP and more on a single port, with additional support for HTTP/3, message brokers, and AI/LLM APIs.",
+    "builder": "Mock-Server team",
+    "builderUrl": "https://github.com/mock-server",
+    "stars": 5025,
+    "language": "Java",
+    "youtube": "https://youtube.com/shorts/x7UAw-fv-eM",
+    "instagram": "https://www.instagram.com/reel/DhA1eHThtHo/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4s6xq5rmx2c",
+    "featuredAt": "2026-12-16T14:37:53.035Z",
+    "slug": "mock-server-mockserver-monorepo",
+    "hook": "Test any service without a server",
+    "pitch": "A single binary lets you mock, proxy, or chaos-test any HTTP(S) service—HTTP/1.1, HTTP/2, gRPC, WebSockets and more—all on one port. Run it in Docker in seconds and start faking endpoints without any setup."
   }
 ]
