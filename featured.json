@@ -2526,5 +2526,21 @@
     "slug": "mock-server-mockserver-monorepo",
     "hook": "Test any service without a server",
     "pitch": "A single binary lets you mock, proxy, or chaos-test any HTTP(S) service—HTTP/1.1, HTTP/2, gRPC, WebSockets and more—all on one port. Run it in Docker in seconds and start faking endpoints without any setup."
+  },
+  {
+    "repo": "middleapi/orpc",
+    "url": "https://github.com/middleapi/orpc",
+    "about": "Typesafe APIs Made Simple 🪄",
+    "builder": "middleapi team",
+    "builderUrl": "https://github.com/middleapi",
+    "stars": 5826,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/Zep2YwRkglY",
+    "instagram": "https://www.instagram.com/reel/DhCVlb1B3iK/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4tnvqed472i",
+    "featuredAt": "2026-12-17T04:37:43.164Z",
+    "slug": "middleapi-orpc",
+    "hook": "Sync client and server code automatically",
+    "pitch": "Write your API once as plain TypeScript functions and get a fully typed client plus a REST endpoint with OpenAPI docs automatically. It runs everywhere—Node, Bun, Deno, Cloudflare Workers—so you can focus on code, not glue."
   }
 ]

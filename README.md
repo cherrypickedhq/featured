@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (158)
+## Featured (159)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**middleapi/orpc**](https://github.com/middleapi/orpc)<br><sub>★ 5.8k · TypeScript</sub> | Typesafe APIs Made Simple 🪄 | [middleapi team](https://github.com/middleapi) | [Short](https://youtube.com/shorts/Zep2YwRkglY) · [Reel](https://www.instagram.com/reel/DhCVlb1B3iK/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4tnvqed472i) | 2026-12-17 |
 | [**mock-server/mockserver-monorepo**](https://github.com/mock-server/mockserver-monorepo)<br><sub>★ 5k · Java</sub> | MockServer is an HTTP(S) mock server and proxy for testing that lets you mock APIs, inspect and modify live traffic, and inject failures. I… | [Mock-Server team](https://github.com/mock-server) | [Short](https://youtube.com/shorts/x7UAw-fv-eM) · [Reel](https://www.instagram.com/reel/DhA1eHThtHo/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4s6xq5rmx2c) | 2026-12-16 |
 | [**jestjs/jest**](https://github.com/jestjs/jest)<br><sub>★ 45k · TypeScript</sub> | Delightful JavaScript Testing. | [Jest team](https://github.com/jestjs) | [Short](https://youtube.com/shorts/kX0jqTHedkA) · [Reel](https://www.instagram.com/reel/DhATHU_zftp/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4ro6s67bm2o) | 2026-12-16 |
 | [**bevyengine/bevy**](https://github.com/bevyengine/bevy)<br><sub>★ 50k · Rust</sub> | A refreshingly simple data-driven game engine built in Rust | [Bevy Engine team](https://github.com/bevyengine) | [Short](https://youtube.com/shorts/SGyZ64nUcYk) · [Reel](https://www.instagram.com/reel/Dg_wxYHB2uz/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4r5gbrasi2e) | 2026-12-16 |
