@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (160)
+## Featured (161)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**FFmpeg/FFmpeg**](https://github.com/FFmpeg/FFmpeg)<br><sub>★ 69k · C</sub> | Mirror of https://git.ffmpeg.org/ffmpeg.git | [FFmpeg team](https://github.com/FFmpeg) | [Short](https://youtube.com/shorts/ZJvBRs1JPgk) · [Reel](https://www.instagram.com/reel/DhDaURtuW6n/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4uphj3k4a2n) | 2026-12-17 |
 | [**home-assistant/core**](https://github.com/home-assistant/core)<br><sub>★ 93k · Python</sub> | :house_with_garden: Open source home automation that puts local control and privacy first. | [Home Assistant team](https://github.com/home-assistant) | [Short](https://youtube.com/shorts/eD2RzvwSxAw) · [Reel](https://www.instagram.com/reel/DhC35s9zbnp/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4u6nqlr6n26) | 2026-12-17 |
 | [**middleapi/orpc**](https://github.com/middleapi/orpc)<br><sub>★ 5.8k · TypeScript</sub> | Typesafe APIs Made Simple 🪄 | [middleapi team](https://github.com/middleapi) | [Short](https://youtube.com/shorts/Zep2YwRkglY) · [Reel](https://www.instagram.com/reel/DhCVlb1B3iK/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4tnvqed472i) | 2026-12-17 |
 | [**mock-server/mockserver-monorepo**](https://github.com/mock-server/mockserver-monorepo)<br><sub>★ 5k · Java</sub> | MockServer is an HTTP(S) mock server and proxy for testing that lets you mock APIs, inspect and modify live traffic, and inject failures. I… | [Mock-Server team](https://github.com/mock-server) | [Short](https://youtube.com/shorts/x7UAw-fv-eM) · [Reel](https://www.instagram.com/reel/DhA1eHThtHo/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4s6xq5rmx2c) | 2026-12-16 |

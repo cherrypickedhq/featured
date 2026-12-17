@@ -2558,5 +2558,21 @@
     "slug": "home-assistant-core",
     "hook": "Control your home without leaving your phone",
     "pitch": "Home Assistant Core runs on a Raspberry Pi or local server, letting lights and sensors respond instantly. It’s open-source Python that keeps all data at home, so you stay in control of your smart devices."
+  },
+  {
+    "repo": "FFmpeg/FFmpeg",
+    "url": "https://github.com/FFmpeg/FFmpeg",
+    "about": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+    "builder": "FFmpeg team",
+    "builderUrl": "https://github.com/FFmpeg",
+    "stars": 69350,
+    "language": "C",
+    "youtube": "https://youtube.com/shorts/ZJvBRs1JPgk",
+    "instagram": "https://www.instagram.com/reel/DhDaURtuW6n/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4uphj3k4a2n",
+    "featuredAt": "2026-12-17T14:37:30.123Z",
+    "slug": "ffmpeg-ffmpeg",
+    "hook": "Convert and stream video on any computer",
+    "pitch": "FFmpeg bundles command-line tools to convert, edit, and stream audio-video files. Its libavcodec supports a huge range of codecs, so you can re-encode a file in one step and play it everywhere. All open-source and written in C."
   }
 ]
