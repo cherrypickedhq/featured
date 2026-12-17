@@ -2542,5 +2542,21 @@
     "slug": "middleapi-orpc",
     "hook": "Sync client and server code automatically",
     "pitch": "Write your API once as plain TypeScript functions and get a fully typed client plus a REST endpoint with OpenAPI docs automatically. It runs everywhere—Node, Bun, Deno, Cloudflare Workers—so you can focus on code, not glue."
+  },
+  {
+    "repo": "home-assistant/core",
+    "url": "https://github.com/home-assistant/core",
+    "about": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+    "builder": "Home Assistant team",
+    "builderUrl": "https://github.com/home-assistant",
+    "stars": 92837,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/eD2RzvwSxAw",
+    "instagram": "https://www.instagram.com/reel/DhC35s9zbnp/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4u6nqlr6n26",
+    "featuredAt": "2026-12-17T09:37:36.176Z",
+    "slug": "home-assistant-core",
+    "hook": "Control your home without leaving your phone",
+    "pitch": "Home Assistant Core runs on a Raspberry Pi or local server, letting lights and sensors respond instantly. It’s open-source Python that keeps all data at home, so you stay in control of your smart devices."
   }
 ]
