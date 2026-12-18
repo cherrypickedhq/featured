@@ -2590,5 +2590,21 @@
     "slug": "supercollider-supercollider",
     "hook": "Create live music with code",
     "pitch": "SuperCollider lets you write code that instantly becomes sound. Its real-time audio server scsynth ships with hundreds of unit generators for synthesis and processing, so you hear music as you type. Perfect for live coding performances."
+  },
+  {
+    "repo": "libredb/libredb-studio",
+    "url": "https://github.com/libredb/libredb-studio",
+    "about": "One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An open-source SQL IDE with SSO, audit trail and AI-assisted queries MIT licensed, with nothing held back behind an enterprise wall.",
+    "builder": "LibreDB team",
+    "builderUrl": "https://github.com/libredb",
+    "stars": 1409,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/6FyKNmABMG8",
+    "instagram": "https://www.instagram.com/reel/DhFcstZhKg_/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4wp4o7fhu2e",
+    "featuredAt": "2026-12-18T09:37:37.031Z",
+    "slug": "libredb-libredb-studio",
+    "hook": "One tab to browse any database, no setup.",
+    "pitch": "A browser-based SQL IDE that connects to PostgreSQL, MySQL, MongoDB, Redis and dozens more from a single tab. Launch it with one command (docker or npx) and let the built-in AI draft queries for you."
   }
 ]
