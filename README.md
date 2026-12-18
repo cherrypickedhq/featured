@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (161)
+## Featured (162)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**supercollider/supercollider**](https://github.com/supercollider/supercollider)<br><sub>★ 6.9k · C++</sub> | An audio server, programming language, and IDE for sound synthesis and algorithmic composition. | [SuperCollider team](https://github.com/supercollider) | [Short](https://youtube.com/shorts/Gdse0Ur1bv4) · [Reel](https://www.instagram.com/reel/DhE6Xm9okx_/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4w6ea4fec2o) | 2026-12-18 |
 | [**FFmpeg/FFmpeg**](https://github.com/FFmpeg/FFmpeg)<br><sub>★ 69k · C</sub> | Mirror of https://git.ffmpeg.org/ffmpeg.git | [FFmpeg team](https://github.com/FFmpeg) | [Short](https://youtube.com/shorts/ZJvBRs1JPgk) · [Reel](https://www.instagram.com/reel/DhDaURtuW6n/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4uphj3k4a2n) | 2026-12-17 |
 | [**home-assistant/core**](https://github.com/home-assistant/core)<br><sub>★ 93k · Python</sub> | :house_with_garden: Open source home automation that puts local control and privacy first. | [Home Assistant team](https://github.com/home-assistant) | [Short](https://youtube.com/shorts/eD2RzvwSxAw) · [Reel](https://www.instagram.com/reel/DhC35s9zbnp/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4u6nqlr6n26) | 2026-12-17 |
 | [**middleapi/orpc**](https://github.com/middleapi/orpc)<br><sub>★ 5.8k · TypeScript</sub> | Typesafe APIs Made Simple 🪄 | [middleapi team](https://github.com/middleapi) | [Short](https://youtube.com/shorts/Zep2YwRkglY) · [Reel](https://www.instagram.com/reel/DhCVlb1B3iK/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4tnvqed472i) | 2026-12-17 |

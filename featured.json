@@ -2574,5 +2574,21 @@
     "slug": "ffmpeg-ffmpeg",
     "hook": "Convert and stream video on any computer",
     "pitch": "FFmpeg bundles command-line tools to convert, edit, and stream audio-video files. Its libavcodec supports a huge range of codecs, so you can re-encode a file in one step and play it everywhere. All open-source and written in C."
+  },
+  {
+    "repo": "supercollider/supercollider",
+    "url": "https://github.com/supercollider/supercollider",
+    "about": "An audio server, programming language, and IDE for sound synthesis and algorithmic composition.",
+    "builder": "SuperCollider team",
+    "builderUrl": "https://github.com/supercollider",
+    "stars": 6885,
+    "language": "C++",
+    "youtube": "https://youtube.com/shorts/Gdse0Ur1bv4",
+    "instagram": "https://www.instagram.com/reel/DhE6Xm9okx_/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4w6ea4fec2o",
+    "featuredAt": "2026-12-18T04:37:37.035Z",
+    "slug": "supercollider-supercollider",
+    "hook": "Create live music with code",
+    "pitch": "SuperCollider lets you write code that instantly becomes sound. Its real-time audio server scsynth ships with hundreds of unit generators for synthesis and processing, so you hear music as you type. Perfect for live coding performances."
   }
 ]
