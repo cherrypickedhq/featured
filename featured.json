@@ -2606,5 +2606,21 @@
     "slug": "libredb-libredb-studio",
     "hook": "One tab to browse any database, no setup.",
     "pitch": "A browser-based SQL IDE that connects to PostgreSQL, MySQL, MongoDB, Redis and dozens more from a single tab. Launch it with one command (docker or npx) and let the built-in AI draft queries for you."
+  },
+  {
+    "repo": "gogs/gogs",
+    "url": "https://github.com/gogs/gogs",
+    "about": "The painless way to host your own Git service",
+    "builder": "Gogs team",
+    "builderUrl": "https://github.com/gogs",
+    "stars": 48046,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/b7obogjLbiA",
+    "instagram": "https://www.instagram.com/reel/DhF_CfkhPju/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4x7v7uyqg2e",
+    "featuredAt": "2026-12-18T14:37:40.307Z",
+    "slug": "gogs-gogs",
+    "hook": "Set up your own Git server easily",
+    "pitch": "A single binary gives you a full web UI for Git over SSH or HTTP, so your team can push, pull and browse code instantly. Works on a Raspberry Pi or a cheap cloud droplet."
   }
 ]
