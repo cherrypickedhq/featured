@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (164)
+## Featured (165)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**unclecode/crawl4ai**](https://github.com/unclecode/crawl4ai)<br><sub>★ 89k · Python</sub> | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Ful… | [UncleCode](https://github.com/unclecode) | [Short](https://youtube.com/shorts/RqYnfJ6eDqA) · [Reel](https://www.instagram.com/reel/DhHfR3xhQey/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4yov5zgwr2e) | 2026-12-19 |
 | [**gogs/gogs**](https://github.com/gogs/gogs)<br><sub>★ 48k · Go</sub> | The painless way to host your own Git service | [Gogs team](https://github.com/gogs) | [Short](https://youtube.com/shorts/b7obogjLbiA) · [Reel](https://www.instagram.com/reel/DhF_CfkhPju/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4x7v7uyqg2e) | 2026-12-18 |
 | [**libredb/libredb-studio**](https://github.com/libredb/libredb-studio)<br><sub>★ 1.4k · TypeScript</sub> | One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An… | [LibreDB team](https://github.com/libredb) | [Short](https://youtube.com/shorts/6FyKNmABMG8) · [Reel](https://www.instagram.com/reel/DhFcstZhKg_/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4wp4o7fhu2e) | 2026-12-18 |
 | [**supercollider/supercollider**](https://github.com/supercollider/supercollider)<br><sub>★ 6.9k · C++</sub> | An audio server, programming language, and IDE for sound synthesis and algorithmic composition. | [SuperCollider team](https://github.com/supercollider) | [Short](https://youtube.com/shorts/Gdse0Ur1bv4) · [Reel](https://www.instagram.com/reel/DhE6Xm9okx_/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4w6ea4fec2o) | 2026-12-18 |

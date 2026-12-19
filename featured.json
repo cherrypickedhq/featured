@@ -2622,5 +2622,21 @@
     "slug": "gogs-gogs",
     "hook": "Set up your own Git server easily",
     "pitch": "A single binary gives you a full web UI for Git over SSH or HTTP, so your team can push, pull and browse code instantly. Works on a Raspberry Pi or a cheap cloud droplet."
+  },
+  {
+    "repo": "unclecode/crawl4ai",
+    "url": "https://github.com/unclecode/crawl4ai",
+    "about": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+    "builder": "UncleCode",
+    "builderUrl": "https://github.com/unclecode",
+    "stars": 88929,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/RqYnfJ6eDqA",
+    "instagram": "https://www.instagram.com/reel/DhHfR3xhQey/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4yov5zgwr2e",
+    "featuredAt": "2026-12-19T04:37:59.544Z",
+    "slug": "unclecode-crawl4ai",
+    "hook": "Turn any web page into clean Markdown",
+    "pitch": "Need clean text from any site? crawl4ai fetches the page, strips menus and returns tidy Markdown or structured JSON you can feed to an LLM. It even offers a free API key with 1,000 monthly credits. 📄"
   }
 ]
