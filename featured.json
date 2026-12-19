@@ -2638,5 +2638,21 @@
     "slug": "unclecode-crawl4ai",
     "hook": "Turn any web page into clean Markdown",
     "pitch": "Need clean text from any site? crawl4ai fetches the page, strips menus and returns tidy Markdown or structured JSON you can feed to an LLM. It even offers a free API key with 1,000 monthly credits. 📄"
+  },
+  {
+    "repo": "OpenBMB/VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "about": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "builder": "OpenBMB team",
+    "builderUrl": "https://github.com/OpenBMB",
+    "stars": 44049,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/er8okfc70fk",
+    "instagram": "https://www.instagram.com/reel/DhIBi9cOdpx/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4z7mpuya62r",
+    "featuredAt": "2026-12-19T09:37:38.379Z",
+    "slug": "openbmb-voxcpm",
+    "hook": "Natural speech in any language",
+    "pitch": "VoxCPM generates natural speech in 30 languages directly from text, no language tags needed. It can design a brand-new voice from a simple description and outputs studio-quality 48kHz audio. Perfect for developers needing fast, multilingual voice synthesis."
   }
 ]
