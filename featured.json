@@ -2654,5 +2654,21 @@
     "slug": "openbmb-voxcpm",
     "hook": "Natural speech in any language",
     "pitch": "VoxCPM generates natural speech in 30 languages directly from text, no language tags needed. It can design a brand-new voice from a simple description and outputs studio-quality 48kHz audio. Perfect for developers needing fast, multilingual voice synthesis."
+  },
+  {
+    "repo": "saadeghi/daisyui",
+    "url": "https://github.com/saadeghi/daisyui",
+    "about": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+    "builder": "Pouya Saadeghi",
+    "builderUrl": "https://github.com/saadeghi",
+    "stars": 43193,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/x9kqhzwYIcE",
+    "instagram": "https://www.instagram.com/reel/DhIj1JXgxxx/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4zqe4mnfj26",
+    "featuredAt": "2026-12-19T14:37:40.260Z",
+    "slug": "saadeghi-daisyui",
+    "hook": "Stop styling Tailwind components manually",
+    "pitch": "A free UI component library that drops straight into any Tailwind project—just add a class and the design appears. Save hours of manual styling with ready-made pieces, all open source."
   }
 ]
