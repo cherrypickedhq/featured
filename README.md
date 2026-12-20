@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (167)
+## Featured (168)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**apache/echarts**](https://github.com/apache/echarts)<br><sub>★ 68k · TypeScript</sub> | Apache ECharts is a powerful, interactive charting and data visualization library for browser | [The Apache Software Foundation team](https://github.com/apache) | [Short](https://youtube.com/shorts/NjzpbkO79f8) · [Reel](https://www.instagram.com/reel/DhKD9E3p7X1/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n537c7hm2f2i) | 2026-12-20 |
 | [**saadeghi/daisyui**](https://github.com/saadeghi/daisyui)<br><sub>★ 43k · JavaScript</sub> | 🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library | [Pouya Saadeghi](https://github.com/saadeghi) | [Short](https://youtube.com/shorts/x9kqhzwYIcE) · [Reel](https://www.instagram.com/reel/DhIj1JXgxxx/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4zqe4mnfj26) | 2026-12-19 |
 | [**OpenBMB/VoxCPM**](https://github.com/OpenBMB/VoxCPM)<br><sub>★ 44k · Python</sub> | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning | [OpenBMB team](https://github.com/OpenBMB) | [Short](https://youtube.com/shorts/er8okfc70fk) · [Reel](https://www.instagram.com/reel/DhIBi9cOdpx/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4z7mpuya62r) | 2026-12-19 |
 | [**unclecode/crawl4ai**](https://github.com/unclecode/crawl4ai)<br><sub>★ 89k · Python</sub> | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Ful… | [UncleCode](https://github.com/unclecode) | [Short](https://youtube.com/shorts/RqYnfJ6eDqA) · [Reel](https://www.instagram.com/reel/DhHfR3xhQey/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4yov5zgwr2e) | 2026-12-19 |

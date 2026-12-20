@@ -2670,5 +2670,21 @@
     "slug": "saadeghi-daisyui",
     "hook": "Stop styling Tailwind components manually",
     "pitch": "A free UI component library that drops straight into any Tailwind project—just add a class and the design appears. Save hours of manual styling with ready-made pieces, all open source."
+  },
+  {
+    "repo": "apache/echarts",
+    "url": "https://github.com/apache/echarts",
+    "about": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+    "builder": "The Apache Software Foundation team",
+    "builderUrl": "https://github.com/apache",
+    "stars": 67936,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/NjzpbkO79f8",
+    "instagram": "https://www.instagram.com/reel/DhKD9E3p7X1/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n537c7hm2f2i",
+    "featuredAt": "2026-12-20T04:37:35.963Z",
+    "slug": "apache-echarts",
+    "hook": "Add interactive charts without coding",
+    "pitch": "ECharts lets you turn data into interactive web charts with just a few lines. Install it via npm and get zoomable, tooltip-rich visuals straight out of the box. Perfect for dashboards and reports."
   }
 ]
