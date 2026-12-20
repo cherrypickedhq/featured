@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (169)
+## Featured (170)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**phaserjs/phaser**](https://github.com/phaserjs/phaser)<br><sub>★ 41k · JavaScript</sub> | Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers. | [Phaser team](https://github.com/phaserjs) | [Short](https://youtube.com/shorts/UII8DfNRk9g) · [Reel](https://www.instagram.com/reel/DhLIrEtKViM/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n54atzhmis2e) | 2026-12-20 |
 | [**etcd-io/etcd**](https://github.com/etcd-io/etcd)<br><sub>★ 53k · Go</sub> | Distributed reliable key-value store for the most critical data of a distributed system | [etcd-io team](https://github.com/etcd-io) | [Short](https://youtube.com/shorts/cQ6cIvndKwE) · [Reel](https://www.instagram.com/reel/DhKmTaJB2z3/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n53q2zor2j2o) | 2026-12-20 |
 | [**apache/echarts**](https://github.com/apache/echarts)<br><sub>★ 68k · TypeScript</sub> | Apache ECharts is a powerful, interactive charting and data visualization library for browser | [The Apache Software Foundation team](https://github.com/apache) | [Short](https://youtube.com/shorts/NjzpbkO79f8) · [Reel](https://www.instagram.com/reel/DhKD9E3p7X1/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n537c7hm2f2i) | 2026-12-20 |
 | [**saadeghi/daisyui**](https://github.com/saadeghi/daisyui)<br><sub>★ 43k · JavaScript</sub> | 🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library | [Pouya Saadeghi](https://github.com/saadeghi) | [Short](https://youtube.com/shorts/x9kqhzwYIcE) · [Reel](https://www.instagram.com/reel/DhIj1JXgxxx/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n4zqe4mnfj26) | 2026-12-19 |

@@ -2702,5 +2702,21 @@
     "slug": "etcd-io-etcd",
     "hook": "A reliable store for critical data",
     "pitch": "A distributed key-value store that uses the Raft algorithm to stay reliable even when machines fail. It can handle around 10,000 writes per second, keeping your apps responsive."
+  },
+  {
+    "repo": "phaserjs/phaser",
+    "url": "https://github.com/phaserjs/phaser",
+    "about": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
+    "builder": "Phaser team",
+    "builderUrl": "https://github.com/phaserjs",
+    "stars": 41035,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/UII8DfNRk9g",
+    "instagram": "https://www.instagram.com/reel/DhLIrEtKViM/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n54atzhmis2e",
+    "featuredAt": "2026-12-20T14:37:40.032Z",
+    "slug": "phaserjs-phaser",
+    "hook": "Build games for any web browser",
+    "pitch": "Phaser is an open-source framework for building fast HTML5 games across desktop and mobile browsers. It packs WebGL and Canvas rendering, physics, and animations into a minified build of just 401 KB gzipped. You can write in JavaScript or TypeScript and deploy to everything from websites to Discord Activities."
   }
 ]
