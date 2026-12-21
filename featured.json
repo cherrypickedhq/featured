@@ -2750,5 +2750,21 @@
     "slug": "ant-design-ant-design",
     "hook": "Polished UI without building components",
     "pitch": "A React UI library that ships high-quality components out of the box, so you can drop in a button or date picker and look professional instantly. Theme colors are easy to customize, keeping your brand consistent."
+  },
+  {
+    "repo": "iconoir-icons/iconoir",
+    "url": "https://github.com/iconoir-icons/iconoir",
+    "about": "Free, open source (MIT) SVG icon library: 1,383 icons (1,671 SVGs with solid variants) for React, React Native, Vue, Solid, Flutter, CSS, Figma and Framer.",
+    "builder": "Iconoir team",
+    "builderUrl": "https://github.com/iconoir-icons",
+    "stars": 4738,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/RwFB5K9sGw4",
+    "instagram": "https://www.instagram.com/reel/DhNta5fuXKA/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n56rbub4e72t",
+    "featuredAt": "2026-12-21T14:37:35.020Z",
+    "slug": "iconoir-icons-iconoir",
+    "hook": "Add ready icons instantly",
+    "pitch": "Iconoir is an open-source library of over 1,300 SVG icons built on a 24x24 grid. You can grab raw SVGs, link the CSS file, or install native packages for React, Vue, Flutter, and Swift. It makes dropping consistent icons into any app effortless."
   }
 ]
