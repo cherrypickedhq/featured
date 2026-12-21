@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (170)
+## Featured (171)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**TerriaJS/terriajs**](https://github.com/TerriaJS/terriajs)<br><sub>★ 1.4k · TypeScript</sub> | A library for building rich, web-based geospatial 2D & 3D data platforms. | [Terria team](https://github.com/TerriaJS) | [Short](https://youtube.com/shorts/dhV0Yw8m_Lg) · [Reel](https://www.instagram.com/reel/DhMoxaMzwpS/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n55prmdmqn2l) | 2026-12-21 |
 | [**phaserjs/phaser**](https://github.com/phaserjs/phaser)<br><sub>★ 41k · JavaScript</sub> | Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers. | [Phaser team](https://github.com/phaserjs) | [Short](https://youtube.com/shorts/UII8DfNRk9g) · [Reel](https://www.instagram.com/reel/DhLIrEtKViM/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n54atzhmis2e) | 2026-12-20 |
 | [**etcd-io/etcd**](https://github.com/etcd-io/etcd)<br><sub>★ 53k · Go</sub> | Distributed reliable key-value store for the most critical data of a distributed system | [etcd-io team](https://github.com/etcd-io) | [Short](https://youtube.com/shorts/cQ6cIvndKwE) · [Reel](https://www.instagram.com/reel/DhKmTaJB2z3/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n53q2zor2j2o) | 2026-12-20 |
 | [**apache/echarts**](https://github.com/apache/echarts)<br><sub>★ 68k · TypeScript</sub> | Apache ECharts is a powerful, interactive charting and data visualization library for browser | [The Apache Software Foundation team](https://github.com/apache) | [Short](https://youtube.com/shorts/NjzpbkO79f8) · [Reel](https://www.instagram.com/reel/DhKD9E3p7X1/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n537c7hm2f2i) | 2026-12-20 |

@@ -2718,5 +2718,21 @@
     "slug": "phaserjs-phaser",
     "hook": "Build games for any web browser",
     "pitch": "Phaser is an open-source framework for building fast HTML5 games across desktop and mobile browsers. It packs WebGL and Canvas rendering, physics, and animations into a minified build of just 401 KB gzipped. You can write in JavaScript or TypeScript and deploy to everything from websites to Discord Activities."
+  },
+  {
+    "repo": "TerriaJS/terriajs",
+    "url": "https://github.com/TerriaJS/terriajs",
+    "about": "A library for building rich, web-based geospatial 2D & 3D data platforms.",
+    "builder": "Terria team",
+    "builderUrl": "https://github.com/TerriaJS",
+    "stars": 1417,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/dhV0Yw8m_Lg",
+    "instagram": "https://www.instagram.com/reel/DhMoxaMzwpS/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n55prmdmqn2l",
+    "featuredAt": "2026-12-21T04:37:46.359Z",
+    "slug": "terriajs-terriajs",
+    "hook": "Create any map with one library",
+    "pitch": "TerriaJS lets you spin up interactive maps that switch between 3D globe and 2D view. It reads GeoJSON, shapefiles, CSV and even lets you drag-and-drop files for instant visualization. Perfect for mashups of thousands of layers."
   }
 ]
