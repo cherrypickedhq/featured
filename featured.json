@@ -2734,5 +2734,21 @@
     "slug": "terriajs-terriajs",
     "hook": "Create any map with one library",
     "pitch": "TerriaJS lets you spin up interactive maps that switch between 3D globe and 2D view. It reads GeoJSON, shapefiles, CSV and even lets you drag-and-drop files for instant visualization. Perfect for mashups of thousands of layers."
+  },
+  {
+    "repo": "ant-design/ant-design",
+    "url": "https://github.com/ant-design/ant-design",
+    "about": "An enterprise-class UI design language and React UI library",
+    "builder": "Ant Design Team team",
+    "builderUrl": "https://github.com/ant-design",
+    "stars": 100573,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/eWekeFgfVSY",
+    "instagram": "https://www.instagram.com/reel/DhNLGHCsKB9/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n56ajr5aj52r",
+    "featuredAt": "2026-12-21T09:37:43.145Z",
+    "slug": "ant-design-ant-design",
+    "hook": "Polished UI without building components",
+    "pitch": "A React UI library that ships high-quality components out of the box, so you can drop in a button or date picker and look professional instantly. Theme colors are easy to customize, keeping your brand consistent."
   }
 ]
