@@ -2798,5 +2798,21 @@
     "slug": "django-django",
     "hook": "Build clean web apps fast",
     "pitch": "Django is a high-level Python web framework that lets you spin up clean, pragmatic web apps quickly. The docs guide you step-by-step, starting with the install guide and tutorials, so you can hit the ground running."
+  },
+  {
+    "repo": "ydb-platform/ydb",
+    "url": "https://github.com/ydb-platform/ydb",
+    "about": "YDB is an open source Distributed SQL Database that combines high availability and scalability with strong consistency and ACID transactions",
+    "builder": "YDB Platform team",
+    "builderUrl": "https://github.com/ydb-platform",
+    "stars": 4798,
+    "language": "C++",
+    "youtube": "https://youtube.com/shorts/acorXUmLSDY",
+    "instagram": "https://www.instagram.com/reel/DhQSN94yJh2/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5bbrcead32w",
+    "featuredAt": "2026-12-22T14:37:40.059Z",
+    "slug": "ydb-platform-ydb",
+    "hook": "A database that never goes down",
+    "pitch": "YDB is a distributed SQL database that stays available during hardware or even datacenter outages. It lets you scale storage and compute independently while keeping ACID consistency."
   }
 ]
