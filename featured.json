@@ -2766,5 +2766,21 @@
     "slug": "iconoir-icons-iconoir",
     "hook": "Add ready icons instantly",
     "pitch": "Iconoir is an open-source library of over 1,300 SVG icons built on a 24x24 grid. You can grab raw SVGs, link the CSS file, or install native packages for React, Vue, Flutter, and Swift. It makes dropping consistent icons into any app effortless."
+  },
+  {
+    "repo": "supabase/etl",
+    "url": "https://github.com/supabase/etl",
+    "about": "A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary.",
+    "builder": "Supabase team",
+    "builderUrl": "https://github.com/supabase",
+    "stars": 2366,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/0Q6V43Va9bA",
+    "instagram": "https://www.instagram.com/reel/DhPNjEUBs6_/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5aaa3rjry2a",
+    "featuredAt": "2026-12-22T04:37:37.328Z",
+    "slug": "supabase-etl",
+    "hook": "Stream Postgres data anywhere",
+    "pitch": "etl copies all existing rows then streams live changes straight from Postgres, so you get continuous replication without a disk spool. Run it as a binary or embed the Rust library for seamless integration."
   }
 ]

@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (173)
+## Featured (174)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**supabase/etl**](https://github.com/supabase/etl)<br><sub>★ 2.4k · Rust</sub> | A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary. | [Supabase team](https://github.com/supabase) | [Short](https://youtube.com/shorts/0Q6V43Va9bA) · [Reel](https://www.instagram.com/reel/DhPNjEUBs6_/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5aaa3rjry2a) | 2026-12-22 |
 | [**iconoir-icons/iconoir**](https://github.com/iconoir-icons/iconoir)<br><sub>★ 4.7k · TypeScript</sub> | Free, open source (MIT) SVG icon library: 1,383 icons (1,671 SVGs with solid variants) for React, React Native, Vue, Solid, Flutter, CSS, F… | [Iconoir team](https://github.com/iconoir-icons) | [Short](https://youtube.com/shorts/RwFB5K9sGw4) · [Reel](https://www.instagram.com/reel/DhNta5fuXKA/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n56rbub4e72t) | 2026-12-21 |
 | [**ant-design/ant-design**](https://github.com/ant-design/ant-design)<br><sub>★ 101k · TypeScript</sub> | An enterprise-class UI design language and React UI library | [Ant Design Team team](https://github.com/ant-design) | [Short](https://youtube.com/shorts/eWekeFgfVSY) · [Reel](https://www.instagram.com/reel/DhNLGHCsKB9/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n56ajr5aj52r) | 2026-12-21 |
 | [**TerriaJS/terriajs**](https://github.com/TerriaJS/terriajs)<br><sub>★ 1.4k · TypeScript</sub> | A library for building rich, web-based geospatial 2D & 3D data platforms. | [Terria team](https://github.com/TerriaJS) | [Short](https://youtube.com/shorts/dhV0Yw8m_Lg) · [Reel](https://www.instagram.com/reel/DhMoxaMzwpS/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n55prmdmqn2l) | 2026-12-21 |
