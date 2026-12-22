@@ -2782,5 +2782,21 @@
     "slug": "supabase-etl",
     "hook": "Stream Postgres data anywhere",
     "pitch": "etl copies all existing rows then streams live changes straight from Postgres, so you get continuous replication without a disk spool. Run it as a binary or embed the Rust library for seamless integration."
+  },
+  {
+    "repo": "django/django",
+    "url": "https://github.com/django/django",
+    "about": "The Web framework for perfectionists with deadlines.",
+    "builder": "Django team",
+    "builderUrl": "https://github.com/django",
+    "stars": 91311,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/LpENZTC4dhU",
+    "instagram": "https://www.instagram.com/reel/DhPv4I8J3J6/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5aqyd5pcs26",
+    "featuredAt": "2026-12-22T09:37:35.988Z",
+    "slug": "django-django",
+    "hook": "Build clean web apps fast",
+    "pitch": "Django is a high-level Python web framework that lets you spin up clean, pragmatic web apps quickly. The docs guide you step-by-step, starting with the install guide and tutorials, so you can hit the ground running."
   }
 ]
