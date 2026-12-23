@@ -2846,5 +2846,21 @@
     "slug": "tailwindlabs-tailwindcss",
     "hook": "Build custom designs without writing new CSS",
     "pitch": "A utility-first CSS framework for rapidly building custom user interfaces. Drop the stylesheet files and apply styles right in your markup to speed up UI work. It’s free and open source."
+  },
+  {
+    "repo": "litestar-org/litestar",
+    "url": "https://github.com/litestar-org/litestar",
+    "about": "Light, flexible and extensible ASGI framework | Built to scale",
+    "builder": "Litestar team",
+    "builderUrl": "https://github.com/litestar-org",
+    "stars": 8604,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/Yp8cIDM1zBo",
+    "instagram": "https://www.instagram.com/reel/DhS3AWduTGH/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ds7pid2r2c",
+    "featuredAt": "2026-12-23T14:37:36.724Z",
+    "slug": "litestar-org-litestar",
+    "hook": "Build fast Python apps",
+    "pitch": "Litestar is a flexible ASGI framework focused on building high-performance APIs in Python. It handles data validation, dependency injection, and automatic OpenAPI schema generation right out of the box."
   }
 ]
