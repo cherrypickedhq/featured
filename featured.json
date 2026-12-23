@@ -2814,5 +2814,21 @@
     "slug": "ydb-platform-ydb",
     "hook": "A database that never goes down",
     "pitch": "YDB is a distributed SQL database that stays available during hardware or even datacenter outages. It lets you scale storage and compute independently while keeping ACID consistency."
+  },
+  {
+    "repo": "pulldown-cmark/pulldown-cmark",
+    "url": "https://github.com/pulldown-cmark/pulldown-cmark",
+    "about": "An efficient, reliable parser for CommonMark, a standard dialect of Markdown",
+    "builder": "pulldown-cmark team",
+    "builderUrl": "https://github.com/pulldown-cmark",
+    "stars": 2776,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/f2JVThPC2tI",
+    "instagram": "https://www.instagram.com/reel/DhRyWE9vlFf/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5cqoxooam2e",
+    "featuredAt": "2026-12-23T04:37:39.324Z",
+    "slug": "pulldown-cmark-pulldown-cmark",
+    "hook": "Fast, safe Markdown parser for Rust",
+    "pitch": "A pull-parser that reads Markdown line by line, keeping memory use tiny and speed high. It’s pure Rust, alloc-free for most text, and outputs clean HTML. Perfect for fast note-to-web conversion."
   }
 ]
