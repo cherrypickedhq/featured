@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (177)
+## Featured (178)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**tailwindlabs/tailwindcss**](https://github.com/tailwindlabs/tailwindcss)<br><sub>★ 99k · TypeScript</sub> | A utility-first CSS framework for rapid UI development. | [Tailwind Labs team](https://github.com/tailwindlabs) | [Short](https://youtube.com/shorts/B_lELKLZ2Uo) · [Reel](https://www.instagram.com/reel/DhSUrdCtwGd/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5dbhjgzal2e) | 2026-12-23 |
 | [**pulldown-cmark/pulldown-cmark**](https://github.com/pulldown-cmark/pulldown-cmark)<br><sub>★ 2.8k · Rust</sub> | An efficient, reliable parser for CommonMark, a standard dialect of Markdown | [pulldown-cmark team](https://github.com/pulldown-cmark) | [Short](https://youtube.com/shorts/f2JVThPC2tI) · [Reel](https://www.instagram.com/reel/DhRyWE9vlFf/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5cqoxooam2e) | 2026-12-23 |
 | [**ydb-platform/ydb**](https://github.com/ydb-platform/ydb)<br><sub>★ 4.8k · C++</sub> | YDB is an open source Distributed SQL Database that combines high availability and scalability with strong consistency and ACID transactions | [YDB Platform team](https://github.com/ydb-platform) | [Short](https://youtube.com/shorts/acorXUmLSDY) · [Reel](https://www.instagram.com/reel/DhQSN94yJh2/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5bbrcead32w) | 2026-12-22 |
 | [**django/django**](https://github.com/django/django)<br><sub>★ 91k · Python</sub> | The Web framework for perfectionists with deadlines. | [Django team](https://github.com/django) | [Short](https://youtube.com/shorts/LpENZTC4dhU) · [Reel](https://www.instagram.com/reel/DhPv4I8J3J6/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5aqyd5pcs26) | 2026-12-22 |

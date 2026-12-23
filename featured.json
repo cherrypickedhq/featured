@@ -2830,5 +2830,21 @@
     "slug": "pulldown-cmark-pulldown-cmark",
     "hook": "Fast, safe Markdown parser for Rust",
     "pitch": "A pull-parser that reads Markdown line by line, keeping memory use tiny and speed high. It’s pure Rust, alloc-free for most text, and outputs clean HTML. Perfect for fast note-to-web conversion."
+  },
+  {
+    "repo": "tailwindlabs/tailwindcss",
+    "url": "https://github.com/tailwindlabs/tailwindcss",
+    "about": "A utility-first CSS framework for rapid UI development.",
+    "builder": "Tailwind Labs team",
+    "builderUrl": "https://github.com/tailwindlabs",
+    "stars": 99155,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/B_lELKLZ2Uo",
+    "instagram": "https://www.instagram.com/reel/DhSUrdCtwGd/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5dbhjgzal2e",
+    "featuredAt": "2026-12-23T09:37:39.646Z",
+    "slug": "tailwindlabs-tailwindcss",
+    "hook": "Build custom designs without writing new CSS",
+    "pitch": "A utility-first CSS framework for rapidly building custom user interfaces. Drop the stylesheet files and apply styles right in your markup to speed up UI work. It’s free and open source."
   }
 ]
