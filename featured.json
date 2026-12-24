@@ -2894,5 +2894,21 @@
     "slug": "opencv-opencv",
     "hook": "Give your computer eyes to see",
     "pitch": "OpenCV is a free library that lets you add image processing and deep-learning vision to your apps. Check out the official docs at docs.opencv.org for examples and tutorials. It works straight from C++."
+  },
+  {
+    "repo": "kornia/kornia",
+    "url": "https://github.com/kornia/kornia",
+    "about": "🐍 Geometric Computer Vision Library for Spatial AI",
+    "builder": "kornia team",
+    "builderUrl": "https://github.com/kornia",
+    "stars": 12548,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/hs6_SD2EdQ4",
+    "instagram": "https://www.instagram.com/reel/DhVb0L6K-eG/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5gcozh24k2o",
+    "featuredAt": "2026-12-24T14:37:43.442Z",
+    "slug": "kornia-kornia",
+    "hook": "Process images faster with deep learning",
+    "pitch": "Process images faster with deep learning using a differentiable computer vision library built on PyTorch. It features over 1,200 public operators including batched minimal solvers, local features, and spatial geometry right on your graphics card."
   }
 ]
