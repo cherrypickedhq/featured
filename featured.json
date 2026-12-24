@@ -2878,5 +2878,21 @@
     "slug": "spockframework-spock",
     "hook": "Test Java and Groovy apps cleanly",
     "pitch": "Spock is a BDD-style testing framework for Java and Groovy. It lets you write clear specifications, and the core module is all you need to get started. 😊"
+  },
+  {
+    "repo": "opencv/opencv",
+    "url": "https://github.com/opencv/opencv",
+    "about": "Open Source Computer Vision Library",
+    "builder": "OpenCV team",
+    "builderUrl": "https://github.com/opencv",
+    "stars": 92015,
+    "language": "C++",
+    "youtube": "https://youtube.com/shorts/Pugs4ds6xnI",
+    "instagram": "https://www.instagram.com/reel/DhU5kBLhTrO/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5frxrvj2y2n",
+    "featuredAt": "2026-12-24T09:37:41.483Z",
+    "slug": "opencv-opencv",
+    "hook": "Give your computer eyes to see",
+    "pitch": "OpenCV is a free library that lets you add image processing and deep-learning vision to your apps. Check out the official docs at docs.opencv.org for examples and tutorials. It works straight from C++."
   }
 ]
