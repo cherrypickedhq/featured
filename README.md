@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (179)
+## Featured (180)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**spockframework/spock**](https://github.com/spockframework/spock)<br><sub>★ 3.6k · Java</sub> | The Enterprise-ready testing and specification framework. | [Spock Framework team](https://github.com/spockframework) | [Short](https://youtube.com/shorts/7Zvyvbk6vYA) · [Reel](https://www.instagram.com/reel/DhUXIxstD0G/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5fb5wryqp2t) | 2026-12-24 |
 | [**litestar-org/litestar**](https://github.com/litestar-org/litestar)<br><sub>★ 8.6k · Python</sub> | Light, flexible and extensible ASGI framework \| Built to scale | [Litestar team](https://github.com/litestar-org) | [Short](https://youtube.com/shorts/Yp8cIDM1zBo) · [Reel](https://www.instagram.com/reel/DhS3AWduTGH/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ds7pid2r2c) | 2026-12-23 |
 | [**tailwindlabs/tailwindcss**](https://github.com/tailwindlabs/tailwindcss)<br><sub>★ 99k · TypeScript</sub> | A utility-first CSS framework for rapid UI development. | [Tailwind Labs team](https://github.com/tailwindlabs) | [Short](https://youtube.com/shorts/B_lELKLZ2Uo) · [Reel](https://www.instagram.com/reel/DhSUrdCtwGd/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5dbhjgzal2e) | 2026-12-23 |
 | [**pulldown-cmark/pulldown-cmark**](https://github.com/pulldown-cmark/pulldown-cmark)<br><sub>★ 2.8k · Rust</sub> | An efficient, reliable parser for CommonMark, a standard dialect of Markdown | [pulldown-cmark team](https://github.com/pulldown-cmark) | [Short](https://youtube.com/shorts/f2JVThPC2tI) · [Reel](https://www.instagram.com/reel/DhRyWE9vlFf/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5cqoxooam2e) | 2026-12-23 |

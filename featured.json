@@ -2862,5 +2862,21 @@
     "slug": "litestar-org-litestar",
     "hook": "Build fast Python apps",
     "pitch": "Litestar is a flexible ASGI framework focused on building high-performance APIs in Python. It handles data validation, dependency injection, and automatic OpenAPI schema generation right out of the box."
+  },
+  {
+    "repo": "spockframework/spock",
+    "url": "https://github.com/spockframework/spock",
+    "about": "The Enterprise-ready testing and specification framework.",
+    "builder": "Spock Framework team",
+    "builderUrl": "https://github.com/spockframework",
+    "stars": 3630,
+    "language": "Java",
+    "youtube": "https://youtube.com/shorts/7Zvyvbk6vYA",
+    "instagram": "https://www.instagram.com/reel/DhUXIxstD0G/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5fb5wryqp2t",
+    "featuredAt": "2026-12-24T04:37:36.722Z",
+    "slug": "spockframework-spock",
+    "hook": "Test Java and Groovy apps cleanly",
+    "pitch": "Spock is a BDD-style testing framework for Java and Groovy. It lets you write clear specifications, and the core module is all you need to get started. 😊"
   }
 ]
