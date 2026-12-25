@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (184)
+## Featured (185)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**ionic-team/ionic-framework**](https://github.com/ionic-team/ionic-framework)<br><sub>★ 53k · TypeScript</sub> | A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript. | [Ionic team](https://github.com/ionic-team) | [Short](https://youtube.com/shorts/gOTjRm-efeg) · [Reel](https://www.instagram.com/reel/DhYAm9wh7F9/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5it6em7ri2p) | 2026-12-25 |
 | [**project-zot/zot**](https://github.com/project-zot/zot)<br><sub>★ 3.2k · Go</sub> | zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specificat… | [The zot Project team](https://github.com/project-zot) | [Short](https://youtube.com/shorts/sQ6HAjkoymk) · [Reel](https://www.instagram.com/reel/DhXeQdvhu7j/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5icf6isu42r) | 2026-12-25 |
 | [**pymupdf/PyMuPDF**](https://github.com/pymupdf/PyMuPDF)<br><sub>★ 11k · Python</sub> | Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since… | [PyMuPDF team](https://github.com/pymupdf) | [Short](https://youtube.com/shorts/Okfmvyghzp8) · [Reel](https://www.instagram.com/reel/DhW77mIh4-O/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5hrmyo6352l) | 2026-12-25 |
 | [**kornia/kornia**](https://github.com/kornia/kornia)<br><sub>★ 13k · Python</sub> | 🐍 Geometric Computer Vision Library for Spatial AI | [kornia team](https://github.com/kornia) | [Short](https://youtube.com/shorts/hs6_SD2EdQ4) · [Reel](https://www.instagram.com/reel/DhVb0L6K-eG/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5gcozh24k2o) | 2026-12-24 |

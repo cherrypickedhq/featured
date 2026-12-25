@@ -2942,5 +2942,21 @@
     "slug": "project-zot-zot",
     "hook": "Store your software containers in one place",
     "pitch": "Meet zot, a production-ready, vendor-neutral OCI image registry. It keeps your container images safe using standard open specifications and is ready for production right away."
+  },
+  {
+    "repo": "ionic-team/ionic-framework",
+    "url": "https://github.com/ionic-team/ionic-framework",
+    "about": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.",
+    "builder": "Ionic team",
+    "builderUrl": "https://github.com/ionic-team",
+    "stars": 52806,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/gOTjRm-efeg",
+    "instagram": "https://www.instagram.com/reel/DhYAm9wh7F9/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5it6em7ri2p",
+    "featuredAt": "2026-12-25T14:37:43.777Z",
+    "slug": "ionic-team-ionic-framework",
+    "hook": "Build mobile apps with web code",
+    "pitch": "Ionic lets you write a single web codebase and output native-quality iOS, Android, or PWA apps. It’s built on Web Components and works with Angular, React, or Vue, so you can keep using the tools you love."
   }
 ]
