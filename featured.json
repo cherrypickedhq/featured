@@ -2926,5 +2926,21 @@
     "slug": "pymupdf-pymupdf",
     "hook": "Extract text and tables from PDFs locally",
     "pitch": "PyMuPDF lets you pull exact text and tables from PDFs on your own machine, fast enough for AI pipelines. Since v2.0 it outputs high-quality Markdown with layout-aware analysis, all without a GPU."
+  },
+  {
+    "repo": "project-zot/zot",
+    "url": "https://github.com/project-zot/zot",
+    "about": "zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)",
+    "builder": "The zot Project team",
+    "builderUrl": "https://github.com/project-zot",
+    "stars": 3195,
+    "language": "Go",
+    "youtube": "https://youtube.com/shorts/sQ6HAjkoymk",
+    "instagram": "https://www.instagram.com/reel/DhXeQdvhu7j/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5icf6isu42r",
+    "featuredAt": "2026-12-25T09:37:34.203Z",
+    "slug": "project-zot-zot",
+    "hook": "Store your software containers in one place",
+    "pitch": "Meet zot, a production-ready, vendor-neutral OCI image registry. It keeps your container images safe using standard open specifications and is ready for production right away."
   }
 ]
