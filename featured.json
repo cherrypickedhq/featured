@@ -2910,5 +2910,21 @@
     "slug": "kornia-kornia",
     "hook": "Process images faster with deep learning",
     "pitch": "Process images faster with deep learning using a differentiable computer vision library built on PyTorch. It features over 1,200 public operators including batched minimal solvers, local features, and spatial geometry right on your graphics card."
+  },
+  {
+    "repo": "pymupdf/PyMuPDF",
+    "url": "https://github.com/pymupdf/PyMuPDF",
+    "about": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-quality Markdown for RAG and agents, running fast on CPU and grounding every result to its source page.",
+    "builder": "PyMuPDF team",
+    "builderUrl": "https://github.com/pymupdf",
+    "stars": 11305,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/Okfmvyghzp8",
+    "instagram": "https://www.instagram.com/reel/DhW77mIh4-O/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5hrmyo6352l",
+    "featuredAt": "2026-12-25T04:37:37.861Z",
+    "slug": "pymupdf-pymupdf",
+    "hook": "Extract text and tables from PDFs locally",
+    "pitch": "PyMuPDF lets you pull exact text and tables from PDFs on your own machine, fast enough for AI pipelines. Since v2.0 it outputs high-quality Markdown with layout-aware analysis, all without a GPU."
   }
 ]

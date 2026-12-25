@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (182)
+## Featured (183)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**pymupdf/PyMuPDF**](https://github.com/pymupdf/PyMuPDF)<br><sub>★ 11k · Python</sub> | Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since… | [PyMuPDF team](https://github.com/pymupdf) | [Short](https://youtube.com/shorts/Okfmvyghzp8) · [Reel](https://www.instagram.com/reel/DhW77mIh4-O/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5hrmyo6352l) | 2026-12-25 |
 | [**kornia/kornia**](https://github.com/kornia/kornia)<br><sub>★ 13k · Python</sub> | 🐍 Geometric Computer Vision Library for Spatial AI | [kornia team](https://github.com/kornia) | [Short](https://youtube.com/shorts/hs6_SD2EdQ4) · [Reel](https://www.instagram.com/reel/DhVb0L6K-eG/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5gcozh24k2o) | 2026-12-24 |
 | [**opencv/opencv**](https://github.com/opencv/opencv)<br><sub>★ 92k · C++</sub> | Open Source Computer Vision Library | [OpenCV team](https://github.com/opencv) | [Short](https://youtube.com/shorts/Pugs4ds6xnI) · [Reel](https://www.instagram.com/reel/DhU5kBLhTrO/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5frxrvj2y2n) | 2026-12-24 |
 | [**spockframework/spock**](https://github.com/spockframework/spock)<br><sub>★ 3.6k · Java</sub> | The Enterprise-ready testing and specification framework. | [Spock Framework team](https://github.com/spockframework) | [Short](https://youtube.com/shorts/7Zvyvbk6vYA) · [Reel](https://www.instagram.com/reel/DhUXIxstD0G/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5fb5wryqp2t) | 2026-12-24 |
