@@ -2990,5 +2990,21 @@
     "slug": "bitshifter-glam-rs",
     "hook": "Fast math for games and graphics",
     "pitch": "A tiny Rust library that gives you vectors, matrices, quaternions and camera helpers, all built for speed. It uses 128-bit SIMD for types like Vec3A, so your graphics code stays snappy. Perfect for game and graphics projects."
+  },
+  {
+    "repo": "kivikakk/comrak",
+    "url": "https://github.com/kivikakk/comrak",
+    "about": "CommonMark + GFM compatible Markdown parser and renderer",
+    "builder": "Asherah Connor",
+    "builderUrl": "https://github.com/kivikakk",
+    "stars": 1763,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/s2P9cYF4SMo",
+    "instagram": "https://www.instagram.com/reel/DhalaiziCXA/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ldn2aurh2r",
+    "featuredAt": "2026-12-26T14:37:48.313Z",
+    "slug": "kivikakk-comrak",
+    "hook": "Convert Markdown to HTML instantly",
+    "pitch": "A Rust-based parser that converts CommonMark and GitHub-flavored Markdown to tidy HTML. It handles tables, task lists, emojis and more, and you can run it directly from the CLI or via the library API."
   }
 ]
