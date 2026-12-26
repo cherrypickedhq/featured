@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (186)
+## Featured (187)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**bitshifter/glam-rs**](https://github.com/bitshifter/glam-rs)<br><sub>★ 2.1k · Rust</sub> | A simple and fast linear algebra library for games and graphics | [Cameron Hart](https://github.com/bitshifter) | [Short](https://youtube.com/shorts/hWaC5AV03A4) · [Reel](https://www.instagram.com/reel/DhaDEcYBn2l/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ksud4gtx2w) | 2026-12-26 |
 | [**mui/material-ui**](https://github.com/mui/material-ui)<br><sub>★ 100k · JavaScript</sub> | Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. | [MUI team](https://github.com/mui) | [Short](https://youtube.com/shorts/lWfuGcM7gZ4) · [Reel](https://www.instagram.com/reel/DhZgvnrPa92/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5kc43nqma2r) | 2026-12-26 |
 | [**ionic-team/ionic-framework**](https://github.com/ionic-team/ionic-framework)<br><sub>★ 53k · TypeScript</sub> | A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript. | [Ionic team](https://github.com/ionic-team) | [Short](https://youtube.com/shorts/gOTjRm-efeg) · [Reel](https://www.instagram.com/reel/DhYAm9wh7F9/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5it6em7ri2p) | 2026-12-25 |
 | [**project-zot/zot**](https://github.com/project-zot/zot)<br><sub>★ 3.2k · Go</sub> | zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specificat… | [The zot Project team](https://github.com/project-zot) | [Short](https://youtube.com/shorts/sQ6HAjkoymk) · [Reel](https://www.instagram.com/reel/DhXeQdvhu7j/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5icf6isu42r) | 2026-12-25 |

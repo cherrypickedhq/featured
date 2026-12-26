@@ -2974,5 +2974,21 @@
     "slug": "mui-material-ui",
     "hook": "Make your app match Google design",
     "pitch": "Material UI ships a full set of React components—buttons, cards, menus—that follow Google’s Material Design, so you can build polished interfaces without writing style code. It’s battle-tested for over a decade and trusted by top product teams."
+  },
+  {
+    "repo": "bitshifter/glam-rs",
+    "url": "https://github.com/bitshifter/glam-rs",
+    "about": "A simple and fast linear algebra library for games and graphics",
+    "builder": "Cameron Hart",
+    "builderUrl": "https://github.com/bitshifter",
+    "stars": 2114,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/hWaC5AV03A4",
+    "instagram": "https://www.instagram.com/reel/DhaDEcYBn2l/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ksud4gtx2w",
+    "featuredAt": "2026-12-26T09:37:42.488Z",
+    "slug": "bitshifter-glam-rs",
+    "hook": "Fast math for games and graphics",
+    "pitch": "A tiny Rust library that gives you vectors, matrices, quaternions and camera helpers, all built for speed. It uses 128-bit SIMD for types like Vec3A, so your graphics code stays snappy. Perfect for game and graphics projects."
   }
 ]
