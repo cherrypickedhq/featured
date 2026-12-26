@@ -2958,5 +2958,21 @@
     "slug": "ionic-team-ionic-framework",
     "hook": "Build mobile apps with web code",
     "pitch": "Ionic lets you write a single web codebase and output native-quality iOS, Android, or PWA apps. It’s built on Web Components and works with Angular, React, or Vue, so you can keep using the tools you love."
+  },
+  {
+    "repo": "mui/material-ui",
+    "url": "https://github.com/mui/material-ui",
+    "about": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+    "builder": "MUI team",
+    "builderUrl": "https://github.com/mui",
+    "stars": 99515,
+    "language": "JavaScript",
+    "youtube": "https://youtube.com/shorts/lWfuGcM7gZ4",
+    "instagram": "https://www.instagram.com/reel/DhZgvnrPa92/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5kc43nqma2r",
+    "featuredAt": "2026-12-26T04:37:33.783Z",
+    "slug": "mui-material-ui",
+    "hook": "Make your app match Google design",
+    "pitch": "Material UI ships a full set of React components—buttons, cards, menus—that follow Google’s Material Design, so you can build polished interfaces without writing style code. It’s battle-tested for over a decade and trusted by top product teams."
   }
 ]
