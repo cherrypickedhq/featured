@@ -3038,5 +3038,21 @@
     "slug": "pikepdf-pikepdf",
     "hook": "Fix broken PDFs instantly on any computer",
     "pitch": "pikepdf lets you open a PDF and it automatically repairs structural damage, then you can merge, split, rotate pages or edit metadata—all from Python. Install with a single pip command, wheels work on all major platforms."
+  },
+  {
+    "repo": "Razeeman/Android-SimpleTimeTracker",
+    "url": "https://github.com/Razeeman/Android-SimpleTimeTracker",
+    "about": "Simple app that tracks time.",
+    "builder": "Anton Razinkov",
+    "builderUrl": "https://github.com/Razeeman",
+    "stars": 1269,
+    "language": "Kotlin",
+    "youtube": "https://youtube.com/shorts/YXZRIk0FG3E",
+    "instagram": "https://www.instagram.com/reel/DhdKLt6Bu2q/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5nu3ts7sd2n",
+    "featuredAt": "2026-12-27T14:37:35.479Z",
+    "slug": "razeeman-android-simpletimetracker",
+    "hook": "Track every minute on phone and watch",
+    "pitch": "A tiny Kotlin app that logs each minute you spend and shows clear daily totals on both your phone and Wear OS watch. No setup needed, just install and start tracking your time."
   }
 ]
