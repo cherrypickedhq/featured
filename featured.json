@@ -3006,5 +3006,21 @@
     "slug": "kivikakk-comrak",
     "hook": "Convert Markdown to HTML instantly",
     "pitch": "A Rust-based parser that converts CommonMark and GitHub-flavored Markdown to tidy HTML. It handles tables, task lists, emojis and more, and you can run it directly from the CLI or via the library API."
+  },
+  {
+    "repo": "cot-rs/cot",
+    "url": "https://github.com/cot-rs/cot",
+    "about": "The Rust web framework for lazy developers.",
+    "builder": "Cot team",
+    "builderUrl": "https://github.com/cot-rs",
+    "stars": 1137,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/ZnKEl7nrP_4",
+    "instagram": "https://www.instagram.com/reel/DhcFhZxhL3n/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5mskox7ky2e",
+    "featuredAt": "2026-12-27T04:37:37.413Z",
+    "slug": "cot-rs-cot",
+    "hook": "Skip the boring setup code for Rust web apps",
+    "pitch": "Cot is a Rust web framework that feels like Django, giving you routes, an ORM and an admin panel right away. It auto-creates migrations from Rust types so you can focus on features, not boilerplate."
   }
 ]
