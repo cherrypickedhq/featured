@@ -3022,5 +3022,21 @@
     "slug": "cot-rs-cot",
     "hook": "Skip the boring setup code for Rust web apps",
     "pitch": "Cot is a Rust web framework that feels like Django, giving you routes, an ORM and an admin panel right away. It auto-creates migrations from Rust types so you can focus on features, not boilerplate."
+  },
+  {
+    "repo": "pikepdf/pikepdf",
+    "url": "https://github.com/pikepdf/pikepdf",
+    "about": "A Python library for reading and writing PDF, powered by QPDF",
+    "builder": "pikepdf team",
+    "builderUrl": "https://github.com/pikepdf",
+    "stars": 2846,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/0jTVg3HpuhU",
+    "instagram": "https://www.instagram.com/reel/Dhcn7ZPBxeW/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5nde2ljct2w",
+    "featuredAt": "2026-12-27T09:37:41.423Z",
+    "slug": "pikepdf-pikepdf",
+    "hook": "Fix broken PDFs instantly on any computer",
+    "pitch": "pikepdf lets you open a PDF and it automatically repairs structural damage, then you can merge, split, rotate pages or edit metadata—all from Python. Install with a single pip command, wheels work on all major platforms."
   }
 ]

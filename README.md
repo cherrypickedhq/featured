@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (189)
+## Featured (190)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**pikepdf/pikepdf**](https://github.com/pikepdf/pikepdf)<br><sub>★ 2.8k · Python</sub> | A Python library for reading and writing PDF, powered by QPDF | [pikepdf team](https://github.com/pikepdf) | [Short](https://youtube.com/shorts/0jTVg3HpuhU) · [Reel](https://www.instagram.com/reel/Dhcn7ZPBxeW/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5nde2ljct2w) | 2026-12-27 |
 | [**cot-rs/cot**](https://github.com/cot-rs/cot)<br><sub>★ 1.1k · Rust</sub> | The Rust web framework for lazy developers. | [Cot team](https://github.com/cot-rs) | [Short](https://youtube.com/shorts/ZnKEl7nrP_4) · [Reel](https://www.instagram.com/reel/DhcFhZxhL3n/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5mskox7ky2e) | 2026-12-27 |
 | [**kivikakk/comrak**](https://github.com/kivikakk/comrak)<br><sub>★ 1.8k · Rust</sub> | CommonMark + GFM compatible Markdown parser and renderer | [Asherah Connor](https://github.com/kivikakk) | [Short](https://youtube.com/shorts/s2P9cYF4SMo) · [Reel](https://www.instagram.com/reel/DhalaiziCXA/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ldn2aurh2r) | 2026-12-26 |
 | [**bitshifter/glam-rs**](https://github.com/bitshifter/glam-rs)<br><sub>★ 2.1k · Rust</sub> | A simple and fast linear algebra library for games and graphics | [Cameron Hart](https://github.com/bitshifter) | [Short](https://youtube.com/shorts/hWaC5AV03A4) · [Reel](https://www.instagram.com/reel/DhaDEcYBn2l/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ksud4gtx2w) | 2026-12-26 |
