@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (192)
+## Featured (193)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**Homebrew/brew**](https://github.com/Homebrew/brew)<br><sub>★ 51k · Ruby</sub> | 🍺 The Package Manager for Everywhere | [Homebrew team](https://github.com/Homebrew) | [Short](https://youtube.com/shorts/FxGFaH_Mgjw) · [Reel](https://www.instagram.com/reel/DhfMpljhu-V/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ptrxqu572a) | 2026-12-28 |
 | [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv)<br><sub>★ 66k · Python</sub> | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. | [Gathin](https://github.com/Gathin23) | [Short](https://youtube.com/shorts/lqUlETFm9B4) · [Reel](https://www.instagram.com/reel/DheqT4ph2MU/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5pczi5x4b2i) | 2026-12-28 |
 | [**Razeeman/Android-SimpleTimeTracker**](https://github.com/Razeeman/Android-SimpleTimeTracker)<br><sub>★ 1.3k · Kotlin</sub> | Simple app that tracks time. | [Anton Razinkov](https://github.com/Razeeman) | [Short](https://youtube.com/shorts/YXZRIk0FG3E) · [Reel](https://www.instagram.com/reel/DhdKLt6Bu2q/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5nu3ts7sd2n) | 2026-12-27 |
 | [**pikepdf/pikepdf**](https://github.com/pikepdf/pikepdf)<br><sub>★ 2.8k · Python</sub> | A Python library for reading and writing PDF, powered by QPDF | [pikepdf team](https://github.com/pikepdf) | [Short](https://youtube.com/shorts/0jTVg3HpuhU) · [Reel](https://www.instagram.com/reel/Dhcn7ZPBxeW/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5nde2ljct2w) | 2026-12-27 |

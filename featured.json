@@ -3070,5 +3070,21 @@
     "slug": "gathin23-cleanyourtv",
     "hook": "Ads and hidden rows on TV?",
     "pitch": "CleanYourTV connects to your Android or Google TV via Wi-Fi, removes bloatware without rooting, and installs an Apple-TV-style launcher. It backs up first, so you can restore in one line."
+  },
+  {
+    "repo": "Homebrew/brew",
+    "url": "https://github.com/Homebrew/brew",
+    "about": "🍺 The Package Manager for Everywhere",
+    "builder": "Homebrew team",
+    "builderUrl": "https://github.com/Homebrew",
+    "stars": 50635,
+    "language": "Ruby",
+    "youtube": "https://youtube.com/shorts/FxGFaH_Mgjw",
+    "instagram": "https://www.instagram.com/reel/DhfMpljhu-V/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5ptrxqu572a",
+    "featuredAt": "2026-12-28T09:37:37.450Z",
+    "slug": "homebrew-brew",
+    "hook": "Skip manual Mac installs",
+    "pitch": "Homebrew’s brew lets you add, update, and remove Mac software with a single command. It automatically pulls the right version and dependencies, and you can keep things tidy by running brew update and brew doctor. Free and open source."
   }
 ]
