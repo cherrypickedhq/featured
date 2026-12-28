@@ -3086,5 +3086,21 @@
     "slug": "homebrew-brew",
     "hook": "Skip manual Mac installs",
     "pitch": "Homebrew’s brew lets you add, update, and remove Mac software with a single command. It automatically pulls the right version and dependencies, and you can keep things tidy by running brew update and brew doctor. Free and open source."
+  },
+  {
+    "repo": "anomalyco/hex",
+    "url": "https://github.com/anomalyco/hex",
+    "about": "Local voice dictation for mac, windows and linux",
+    "builder": "Anomaly team",
+    "builderUrl": "https://github.com/anomalyco",
+    "stars": 11248,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/jCVXPH1lP7U",
+    "instagram": "https://www.instagram.com/reel/DhfvF4CpFdc/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5qem6qo5g2n",
+    "featuredAt": "2026-12-28T14:37:38.503Z",
+    "slug": "anomalyco-hex",
+    "hook": "Speak, hold a key, and text appears now",
+    "pitch": "Hold a shortcut, speak, and Hex pastes the text right where your cursor is. Your dictations stay searchable for a week, and everything runs locally on macOS, Windows, and Linux. Built in Rust and open source."
   }
 ]
