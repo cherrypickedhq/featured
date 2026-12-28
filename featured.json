@@ -3054,5 +3054,21 @@
     "slug": "razeeman-android-simpletimetracker",
     "hook": "Track every minute on phone and watch",
     "pitch": "A tiny Kotlin app that logs each minute you spend and shows clear daily totals on both your phone and Wear OS watch. No setup needed, just install and start tracking your time."
+  },
+  {
+    "repo": "Gathin23/cleanyourtv",
+    "url": "https://github.com/Gathin23/cleanyourtv",
+    "about": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+    "builder": "Gathin",
+    "builderUrl": "https://github.com/Gathin23",
+    "stars": 65613,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/lqUlETFm9B4",
+    "instagram": "https://www.instagram.com/reel/DheqT4ph2MU/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5pczi5x4b2i",
+    "featuredAt": "2026-12-28T04:37:34.644Z",
+    "slug": "gathin23-cleanyourtv",
+    "hook": "Ads and hidden rows on TV?",
+    "pitch": "CleanYourTV connects to your Android or Google TV via Wi-Fi, removes bloatware without rooting, and installs an Apple-TV-style launcher. It backs up first, so you can restore in one line."
   }
 ]
