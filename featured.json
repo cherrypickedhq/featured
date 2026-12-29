@@ -3102,5 +3102,21 @@
     "slug": "anomalyco-hex",
     "hook": "Speak, hold a key, and text appears now",
     "pitch": "Hold a shortcut, speak, and Hex pastes the text right where your cursor is. Your dictations stay searchable for a week, and everything runs locally on macOS, Windows, and Linux. Built in Rust and open source."
+  },
+  {
+    "repo": "pear-devs/pear-desktop",
+    "url": "https://github.com/pear-devs/pear-desktop",
+    "about": "Pear 🍐 is extension for music player",
+    "builder": "pear-devs team",
+    "builderUrl": "https://github.com/pear-devs",
+    "stars": 34275,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/XBLXGjPP5Ys",
+    "instagram": "https://www.instagram.com/reel/DhhPHoRspAx/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5rtii2e5b2l",
+    "featuredAt": "2026-12-29T04:37:40.451Z",
+    "slug": "pear-devs-pear-desktop",
+    "hook": "Turn music sites into desktop apps",
+    "pitch": "A tiny open-source app that opens any music site in a dedicated desktop window. It runs on Windows, macOS and Linux and can be installed via Homebrew, Scoop or the AUR."
   }
 ]
