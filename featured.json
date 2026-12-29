@@ -3118,5 +3118,21 @@
     "slug": "pear-devs-pear-desktop",
     "hook": "Turn music sites into desktop apps",
     "pitch": "A tiny open-source app that opens any music site in a dedicated desktop window. It runs on Windows, macOS and Linux and can be installed via Homebrew, Scoop or the AUR."
+  },
+  {
+    "repo": "strawberrymusicplayer/strawberry",
+    "url": "https://github.com/strawberrymusicplayer/strawberry",
+    "about": ":strawberry: Strawberry Music Player",
+    "builder": "Strawberry Music Player team",
+    "builderUrl": "https://github.com/strawberrymusicplayer",
+    "stars": 4149,
+    "language": "C++",
+    "youtube": "https://youtube.com/shorts/9JNBxxQCDX8",
+    "instagram": "https://www.instagram.com/reel/DhhxcckxpID/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5seax5gai2t",
+    "featuredAt": "2026-12-29T09:37:36.957Z",
+    "slug": "strawberrymusicplayer-strawberry",
+    "hook": "Music library that actually plays everything",
+    "pitch": "A full-featured music player that organizes your library and plays lossless formats with bit-perfect quality. It offers smart playlists, waveform seek bar, and works across Linux, BSD, macOS and Windows (sponsor-only)."
   }
 ]
