@@ -3134,5 +3134,21 @@
     "slug": "strawberrymusicplayer-strawberry",
     "hook": "Music library that actually plays everything",
     "pitch": "A full-featured music player that organizes your library and plays lossless formats with bit-perfect quality. It offers smart playlists, waveform seek bar, and works across Linux, BSD, macOS and Windows (sponsor-only)."
+  },
+  {
+    "repo": "fastlane/fastlane",
+    "url": "https://github.com/fastlane/fastlane",
+    "about": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
+    "builder": "fastlane team",
+    "builderUrl": "https://github.com/fastlane",
+    "stars": 42675,
+    "language": "Ruby",
+    "youtube": "https://youtube.com/shorts/RyA8dlYU1P0",
+    "instagram": "https://www.instagram.com/reel/DhiTxkpMPD4/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5suz7wukr2t",
+    "featuredAt": "2026-12-29T14:37:36.794Z",
+    "slug": "fastlane-fastlane",
+    "hook": "Automate app screenshots and releases",
+    "pitch": "fastlane lets you generate correctly sized screenshots, handle code signing and push your iOS or Android build with a single command. It saves time on repetitive release steps."
   }
 ]
