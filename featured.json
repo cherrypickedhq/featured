@@ -3166,5 +3166,21 @@
     "slug": "mjmirza-app-store-compliance",
     "hook": "Avoid app store rejections before submission",
     "pitch": "A free shell script that scans your iOS or Android project in about a second and flags 128 documented rejection patterns with exact guideline references. Catch critical risks before you submit and save weeks of review time. 🚀"
+  },
+  {
+    "repo": "subhra74/xdm",
+    "url": "https://github.com/subhra74/xdm",
+    "about": "Fast, reliable download accelerator and video downloader since 2013",
+    "builder": "Subhra Das Gupta",
+    "builderUrl": "https://github.com/subhra74",
+    "stars": 9345,
+    "language": "Kotlin",
+    "youtube": "https://youtube.com/shorts/6lIkmUJlV-Y",
+    "instagram": "https://www.instagram.com/reel/DhkWPV2gWXI/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5uupstl752c",
+    "featuredAt": "2026-12-30T09:37:37.814Z",
+    "slug": "subhra74-xdm",
+    "hook": "Fast downloads, one-click video grab",
+    "pitch": "A free download manager that writes straight to the final file, so large files finish the moment the last byte arrives. It also lets you grab videos from the browser with a single click, no extra tools needed."
   }
 ]
