@@ -3182,5 +3182,21 @@
     "slug": "subhra74-xdm",
     "hook": "Fast downloads, one-click video grab",
     "pitch": "A free download manager that writes straight to the final file, so large files finish the moment the last byte arrives. It also lets you grab videos from the browser with a single click, no extra tools needed."
+  },
+  {
+    "repo": "pbatard/rufus",
+    "url": "https://github.com/pbatard/rufus",
+    "about": "The Reliable USB Formatting Utility",
+    "builder": "Pete Batard",
+    "builderUrl": "https://github.com/pbatard",
+    "stars": 38761,
+    "language": "C",
+    "youtube": "https://youtube.com/shorts/S8ijl_DVO4Y",
+    "instagram": "https://www.instagram.com/reel/Dhk4laTuZEq/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5vfidq2gy2o",
+    "featuredAt": "2026-12-30T14:37:44.673Z",
+    "slug": "pbatard-rufus",
+    "hook": "Create bootable USB drives easily",
+    "pitch": "Rufus formats USB drives and writes installers, handling both BIOS and UEFI boot modes. It even creates Windows 11 install media on PCs without TPM or Secure Boot. 🚀"
   }
 ]
