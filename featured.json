@@ -3150,5 +3150,21 @@
     "slug": "fastlane-fastlane",
     "hook": "Automate app screenshots and releases",
     "pitch": "fastlane lets you generate correctly sized screenshots, handle code signing and push your iOS or Android build with a single command. It saves time on repetitive release steps."
+  },
+  {
+    "repo": "mjmirza/app-store-compliance",
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "about": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "builder": "Mirza Iqbal",
+    "builderUrl": "https://github.com/mjmirza",
+    "stars": 12150,
+    "language": "Shell",
+    "youtube": "https://youtube.com/shorts/erJF9LX0zGw",
+    "instagram": "https://www.instagram.com/reel/Dhjz6x8B4I0/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5udxip4s72t",
+    "featuredAt": "2026-12-30T04:37:43.049Z",
+    "slug": "mjmirza-app-store-compliance",
+    "hook": "Avoid app store rejections before submission",
+    "pitch": "A free shell script that scans your iOS or Android project in about a second and flags 128 documented rejection patterns with exact guideline references. Catch critical risks before you submit and save weeks of review time. 🚀"
   }
 ]

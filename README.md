@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (197)
+## Featured (198)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**mjmirza/app-store-compliance**](https://github.com/mjmirza/app-store-compliance)<br><sub>★ 12k · Shell</sub> | Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes,… | [Mirza Iqbal](https://github.com/mjmirza) | [Short](https://youtube.com/shorts/erJF9LX0zGw) · [Reel](https://www.instagram.com/reel/Dhjz6x8B4I0/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5udxip4s72t) | 2026-12-30 |
 | [**fastlane/fastlane**](https://github.com/fastlane/fastlane)<br><sub>★ 43k · Ruby</sub> | 🚀 The easiest way to automate building and releasing your iOS and Android apps | [fastlane team](https://github.com/fastlane) | [Short](https://youtube.com/shorts/RyA8dlYU1P0) · [Reel](https://www.instagram.com/reel/DhiTxkpMPD4/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5suz7wukr2t) | 2026-12-29 |
 | [**strawberrymusicplayer/strawberry**](https://github.com/strawberrymusicplayer/strawberry)<br><sub>★ 4.1k · C++</sub> | :strawberry: Strawberry Music Player | [Strawberry Music Player team](https://github.com/strawberrymusicplayer) | [Short](https://youtube.com/shorts/9JNBxxQCDX8) · [Reel](https://www.instagram.com/reel/DhhxcckxpID/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5seax5gai2t) | 2026-12-29 |
 | [**pear-devs/pear-desktop**](https://github.com/pear-devs/pear-desktop)<br><sub>★ 34k · TypeScript</sub> | Pear 🍐 is extension for music player | [pear-devs team](https://github.com/pear-devs) | [Short](https://youtube.com/shorts/XBLXGjPP5Ys) · [Reel](https://www.instagram.com/reel/DhhPHoRspAx/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5rtii2e5b2l) | 2026-12-29 |
