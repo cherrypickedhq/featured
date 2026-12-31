@@ -3214,5 +3214,21 @@
     "slug": "dulaiduwang003-pavise-game",
     "hook": "Games stutter because of background apps",
     "pitch": "Pavise-Game is a free Windows utility that lowers background process priority and assigns exclusive CPU cores to the game you’re playing. It restores all changes after you quit, keeping your system clean. 🎮"
+  },
+  {
+    "repo": "plotly/dash",
+    "url": "https://github.com/plotly/dash",
+    "about": "Data Apps & Dashboards for Python. No JavaScript Required.",
+    "builder": "Plotly team",
+    "builderUrl": "https://github.com/plotly",
+    "stars": 24549,
+    "language": "Python",
+    "youtube": "https://youtube.com/shorts/VaHJZgdMFAM",
+    "instagram": "https://www.instagram.com/reel/Dhm7CfFudOw/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5xf6sla7f2n",
+    "featuredAt": "2026-12-31T09:37:39.545Z",
+    "slug": "plotly-dash",
+    "hook": "Create interactive data apps without code",
+    "pitch": "Dash lets you create interactive data apps using only Python. UI components like dropdowns and graphs hook straight into your code, and you can spin up a first app in under five minutes. Perfect for data-science dashboards."
   }
 ]

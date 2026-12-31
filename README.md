@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (201)
+## Featured (202)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**plotly/dash**](https://github.com/plotly/dash)<br><sub>★ 25k · Python</sub> | Data Apps & Dashboards for Python. No JavaScript Required. | [Plotly team](https://github.com/plotly) | [Short](https://youtube.com/shorts/VaHJZgdMFAM) · [Reel](https://www.instagram.com/reel/Dhm7CfFudOw/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5xf6sla7f2n) | 2026-12-31 |
 | [**dulaiduwang003/Pavise-Game**](https://github.com/dulaiduwang003/Pavise-Game)<br><sub>★ 3.2k · C#</sub> | Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off g… | [bdth](https://github.com/dulaiduwang003) | [Short](https://youtube.com/shorts/sQ6zlbdIDMQ) · [Reel](https://www.instagram.com/reel/DhmYtbEum04/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5wugspfer2a) | 2026-12-31 |
 | [**pbatard/rufus**](https://github.com/pbatard/rufus)<br><sub>★ 39k · C</sub> | The Reliable USB Formatting Utility | [Pete Batard](https://github.com/pbatard) | [Short](https://youtube.com/shorts/S8ijl_DVO4Y) · [Reel](https://www.instagram.com/reel/Dhk4laTuZEq/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5vfidq2gy2o) | 2026-12-30 |
 | [**subhra74/xdm**](https://github.com/subhra74/xdm)<br><sub>★ 9.3k · Kotlin</sub> | Fast, reliable download accelerator and video downloader since 2013 | [Subhra Das Gupta](https://github.com/subhra74) | [Short](https://youtube.com/shorts/6lIkmUJlV-Y) · [Reel](https://www.instagram.com/reel/DhkWPV2gWXI/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5uupstl752c) | 2026-12-30 |
