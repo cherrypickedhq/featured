@@ -3198,5 +3198,21 @@
     "slug": "pbatard-rufus",
     "hook": "Create bootable USB drives easily",
     "pitch": "Rufus formats USB drives and writes installers, handling both BIOS and UEFI boot modes. It even creates Windows 11 install media on PCs without TPM or Secure Boot. 🚀"
+  },
+  {
+    "repo": "dulaiduwang003/Pavise-Game",
+    "url": "https://github.com/dulaiduwang003/Pavise-Game",
+    "about": "Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, memory and power policies, and restores every change after play. No injection, no telemetry. GPL-3.0.",
+    "builder": "bdth",
+    "builderUrl": "https://github.com/dulaiduwang003",
+    "stars": 3187,
+    "language": "C#",
+    "youtube": "https://youtube.com/shorts/sQ6zlbdIDMQ",
+    "instagram": "https://www.instagram.com/reel/DhmYtbEum04/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5wugspfer2a",
+    "featuredAt": "2026-12-31T04:37:42.168Z",
+    "slug": "dulaiduwang003-pavise-game",
+    "hook": "Games stutter because of background apps",
+    "pitch": "Pavise-Game is a free Windows utility that lowers background process priority and assigns exclusive CPU cores to the game you’re playing. It restores all changes after you quit, keeping your system clean. 🎮"
   }
 ]
