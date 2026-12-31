@@ -3230,5 +3230,21 @@
     "slug": "plotly-dash",
     "hook": "Create interactive data apps without code",
     "pitch": "Dash lets you create interactive data apps using only Python. UI components like dropdowns and graphs hook straight into your code, and you can spin up a first app in under five minutes. Perfect for data-science dashboards."
+  },
+  {
+    "repo": "abue-ammar/tinycast",
+    "url": "https://github.com/abue-ammar/tinycast",
+    "about": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+    "builder": "Abue Ammar",
+    "builderUrl": "https://github.com/abue-ammar",
+    "stars": 10625,
+    "language": "Swift",
+    "youtube": "https://youtube.com/shorts/QvThaLl1NEY",
+    "instagram": "https://www.instagram.com/reel/DhndXkthPm-/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5xvx52ecw2n",
+    "featuredAt": "2026-12-31T14:37:38.889Z",
+    "slug": "abue-ammar-tinycast",
+    "hook": "A faster way to launch apps on Mac",
+    "pitch": "tinycast is a native macOS launcher that lives in your menu bar, keeping your workflow smooth. It saves clipboard history, manages windows, and you can install it with a single brew command. No extra dependencies, just SwiftUI and AppKit. 🚀"
   }
 ]
