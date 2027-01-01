@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (204)
+## Featured (205)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**expo/exact**](https://github.com/expo/exact)<br><sub>★ 6.4k · Rust</sub> | Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. | [Expo team](https://github.com/expo) | [Short](https://youtube.com/shorts/nLDEKG-id2o) · [Reel](https://www.instagram.com/reel/Dhpf5sXhuWP/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zvoqe5m72c) | 2027-01-01 |
 | [**iina/iina**](https://github.com/iina/iina)<br><sub>★ 48k · Swift</sub> | The modern video player for macOS. | [IINA team](https://github.com/iina) | [Short](https://youtube.com/shorts/9kvPmD55SA0) · [Reel](https://www.instagram.com/reel/Dho9f70h0Bj/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zev75utc2a) | 2027-01-01 |
 | [**abue-ammar/tinycast**](https://github.com/abue-ammar/tinycast)<br><sub>★ 11k · Swift</sub> | A native macOS launcher built for productivity. Fast, lightweight, and open source. | [Abue Ammar](https://github.com/abue-ammar) | [Short](https://youtube.com/shorts/QvThaLl1NEY) · [Reel](https://www.instagram.com/reel/DhndXkthPm-/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5xvx52ecw2n) | 2026-12-31 |
 | [**plotly/dash**](https://github.com/plotly/dash)<br><sub>★ 25k · Python</sub> | Data Apps & Dashboards for Python. No JavaScript Required. | [Plotly team](https://github.com/plotly) | [Short](https://youtube.com/shorts/VaHJZgdMFAM) · [Reel](https://www.instagram.com/reel/Dhm7CfFudOw/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5xf6sla7f2n) | 2026-12-31 |

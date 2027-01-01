@@ -3262,5 +3262,21 @@
     "slug": "iina-iina",
     "hook": "A modern video player for your Mac",
     "pitch": "IINA is a modern video player built specifically for macOS using Swift. Based on mpv, it supports picture-in-picture, video thumbnails, and features plugins for online media and custom user scripts."
+  },
+  {
+    "repo": "expo/exact",
+    "url": "https://github.com/expo/exact",
+    "about": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
+    "builder": "Expo team",
+    "builderUrl": "https://github.com/expo",
+    "stars": 6356,
+    "language": "Rust",
+    "youtube": "https://youtube.com/shorts/nLDEKG-id2o",
+    "instagram": "https://www.instagram.com/reel/Dhpf5sXhuWP/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zvoqe5m72c",
+    "featuredAt": "2027-01-01T09:37:29.842Z",
+    "slug": "expo-exact",
+    "hook": "Build one app for every device",
+    "pitch": "Exact lets you write a single Rust-based codebase and ship native apps for web, iOS, Android, macOS, Linux and more. It uses real native controls so screens load instantly, with Rust delivering fast first-frame launches."
   }
 ]
