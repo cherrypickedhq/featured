@@ -3246,5 +3246,21 @@
     "slug": "abue-ammar-tinycast",
     "hook": "A faster way to launch apps on Mac",
     "pitch": "tinycast is a native macOS launcher that lives in your menu bar, keeping your workflow smooth. It saves clipboard history, manages windows, and you can install it with a single brew command. No extra dependencies, just SwiftUI and AppKit. 🚀"
+  },
+  {
+    "repo": "iina/iina",
+    "url": "https://github.com/iina/iina",
+    "about": "The modern video player for macOS.",
+    "builder": "IINA team",
+    "builderUrl": "https://github.com/iina",
+    "stars": 47610,
+    "language": "Swift",
+    "youtube": "https://youtube.com/shorts/9kvPmD55SA0",
+    "instagram": "https://www.instagram.com/reel/Dho9f70h0Bj/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zev75utc2a",
+    "featuredAt": "2027-01-01T04:37:38.002Z",
+    "slug": "iina-iina",
+    "hook": "A modern video player for your Mac",
+    "pitch": "IINA is a modern video player built specifically for macOS using Swift. Based on mpv, it supports picture-in-picture, video thumbnails, and features plugins for online media and custom user scripts."
   }
 ]
