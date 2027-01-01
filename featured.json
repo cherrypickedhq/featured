@@ -3278,5 +3278,21 @@
     "slug": "expo-exact",
     "hook": "Build one app for every device",
     "pitch": "Exact lets you write a single Rust-based codebase and ship native apps for web, iOS, Android, macOS, Linux and more. It uses real native controls so screens load instantly, with Rust delivering fast first-frame launches."
+  },
+  {
+    "repo": "DP-Hridayan/aShellYou",
+    "url": "https://github.com/DP-Hridayan/aShellYou",
+    "about": "A material you designed app for your ADB needs",
+    "builder": "Hridayan",
+    "builderUrl": "https://github.com/DP-Hridayan",
+    "stars": 2907,
+    "language": "Kotlin",
+    "youtube": "https://youtube.com/shorts/j1DK5qlT14Q",
+    "instagram": "https://www.instagram.com/reel/DhqCJhLB-Tt/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n62gfy2wna2n",
+    "featuredAt": "2027-01-01T14:37:30.537Z",
+    "slug": "dp-hridayan-ashellyou",
+    "hook": "Android commands from phone, no PC",
+    "pitch": "Control Android devices without a PC. aShellYou lets you execute ADB commands over Wi-Fi or OTG and even flash fastboot partitions directly from your phone. All open-source and built in Kotlin."
   }
 ]
