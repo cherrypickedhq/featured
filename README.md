@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (208)
+## Featured (209)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**khoj-ai/khoj**](https://github.com/khoj-ai/khoj)<br><sub>★ 39k · Python</sub> | Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any… | [Khoj AI team](https://github.com/khoj-ai) | [Short](https://youtube.com/shorts/aWDBBez9La8) · [Reel](https://www.instagram.com/reel/DhsnCAXhilN/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n64wwcznrv2n) | 2027-01-02 |
 | [**RyanYuuki/AnymeX**](https://github.com/RyanYuuki/AnymeX)<br><sub>★ 1.4k · Dart</sub> | An Open Source app for Tracking Multi Service (AL, MAL, SIMKL) | [Ryan >_<](https://github.com/RyanYuuki) | [Reel](https://www.instagram.com/reel/DhsEstOqvxL/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n64g5mjjjr2t) | 2027-01-02 |
 | [**nonbili/NouTube**](https://github.com/nonbili/NouTube)<br><sub>★ 1.7k · TypeScript</sub> | YouTube and YouTube Music in a single app. No ads, plays in the background. | [ノンビリ team](https://github.com/nonbili) | [Short](https://youtube.com/shorts/GN-uMPHyEgE) · [Reel](https://www.instagram.com/reel/DhriRoAN1dw/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n63vdrnn4m2e) | 2027-01-02 |
 | [**DP-Hridayan/aShellYou**](https://github.com/DP-Hridayan/aShellYou)<br><sub>★ 2.9k · Kotlin</sub> | A material you designed app for your ADB needs | [Hridayan](https://github.com/DP-Hridayan) | [Short](https://youtube.com/shorts/j1DK5qlT14Q) · [Reel](https://www.instagram.com/reel/DhqCJhLB-Tt/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n62gfy2wna2n) | 2027-01-01 |
