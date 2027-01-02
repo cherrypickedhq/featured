@@ -3310,5 +3310,20 @@
     "slug": "nonbili-noutube",
     "hook": "Ad-free YouTube on any device",
     "pitch": "Enjoy YouTube and YouTube Music without ads, background playback, and a built-in download option. It even hides Shorts and lets you block channels or keywords, all from a single open-source app."
+  },
+  {
+    "repo": "RyanYuuki/AnymeX",
+    "url": "https://github.com/RyanYuuki/AnymeX",
+    "about": "An Open Source app for Tracking Multi Service (AL, MAL, SIMKL)",
+    "builder": "Ryan >_<",
+    "builderUrl": "https://github.com/RyanYuuki",
+    "stars": 1378,
+    "language": "Dart",
+    "instagram": "https://www.instagram.com/reel/DhsEstOqvxL/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n64g5mjjjr2t",
+    "featuredAt": "2027-01-02T09:38:54.406Z",
+    "slug": "ryanyuuki-anymex",
+    "hook": "Sync anime progress across sites",
+    "pitch": "AnymeX automatically tracks your anime and manga on AniList, MyAnimeList and Simkl, updating progress without manual effort. It’s a free, open-source Flutter app that works on Android, Windows and more."
   }
 ]

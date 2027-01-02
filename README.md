@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (207)
+## Featured (208)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**RyanYuuki/AnymeX**](https://github.com/RyanYuuki/AnymeX)<br><sub>★ 1.4k · Dart</sub> | An Open Source app for Tracking Multi Service (AL, MAL, SIMKL) | [Ryan >_<](https://github.com/RyanYuuki) | [Reel](https://www.instagram.com/reel/DhsEstOqvxL/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n64g5mjjjr2t) | 2027-01-02 |
 | [**nonbili/NouTube**](https://github.com/nonbili/NouTube)<br><sub>★ 1.7k · TypeScript</sub> | YouTube and YouTube Music in a single app. No ads, plays in the background. | [ノンビリ team](https://github.com/nonbili) | [Short](https://youtube.com/shorts/GN-uMPHyEgE) · [Reel](https://www.instagram.com/reel/DhriRoAN1dw/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n63vdrnn4m2e) | 2027-01-02 |
 | [**DP-Hridayan/aShellYou**](https://github.com/DP-Hridayan/aShellYou)<br><sub>★ 2.9k · Kotlin</sub> | A material you designed app for your ADB needs | [Hridayan](https://github.com/DP-Hridayan) | [Short](https://youtube.com/shorts/j1DK5qlT14Q) · [Reel](https://www.instagram.com/reel/DhqCJhLB-Tt/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n62gfy2wna2n) | 2027-01-01 |
 | [**expo/exact**](https://github.com/expo/exact)<br><sub>★ 6.4k · Rust</sub> | Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. | [Expo team](https://github.com/expo) | [Short](https://youtube.com/shorts/nLDEKG-id2o) · [Reel](https://www.instagram.com/reel/Dhpf5sXhuWP/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zvoqe5m72c) | 2027-01-01 |
