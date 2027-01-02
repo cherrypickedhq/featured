@@ -3294,5 +3294,21 @@
     "slug": "dp-hridayan-ashellyou",
     "hook": "Android commands from phone, no PC",
     "pitch": "Control Android devices without a PC. aShellYou lets you execute ADB commands over Wi-Fi or OTG and even flash fastboot partitions directly from your phone. All open-source and built in Kotlin."
+  },
+  {
+    "repo": "nonbili/NouTube",
+    "url": "https://github.com/nonbili/NouTube",
+    "about": "YouTube and YouTube Music in a single app. No ads, plays in the background.",
+    "builder": "ノンビリ team",
+    "builderUrl": "https://github.com/nonbili",
+    "stars": 1742,
+    "language": "TypeScript",
+    "youtube": "https://youtube.com/shorts/GN-uMPHyEgE",
+    "instagram": "https://www.instagram.com/reel/DhriRoAN1dw/",
+    "bluesky": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n63vdrnn4m2e",
+    "featuredAt": "2027-01-02T04:37:29.914Z",
+    "slug": "nonbili-noutube",
+    "hook": "Ad-free YouTube on any device",
+    "pitch": "Enjoy YouTube and YouTube Music without ads, background playback, and a built-in download option. It even hides Shorts and lets you block channels or keywords, all from a single open-source app."
   }
 ]

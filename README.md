@@ -7,10 +7,11 @@ Browse them all on **[the website](https://cherrypickedhq.github.io/featured)**.
 
 **[💡 Suggest a repo →](https://github.com/cherrypickedhq/featured/issues/new?template=suggest-a-repo.yml)** Built something great, or found something that deserves more eyes? Tell us.
 
-## Featured (206)
+## Featured (207)
 
 | Repo | What it is | Built by | Watch | Featured |
 |---|---|---|---|---|
+| [**nonbili/NouTube**](https://github.com/nonbili/NouTube)<br><sub>★ 1.7k · TypeScript</sub> | YouTube and YouTube Music in a single app. No ads, plays in the background. | [ノンビリ team](https://github.com/nonbili) | [Short](https://youtube.com/shorts/GN-uMPHyEgE) · [Reel](https://www.instagram.com/reel/DhriRoAN1dw/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n63vdrnn4m2e) | 2027-01-02 |
 | [**DP-Hridayan/aShellYou**](https://github.com/DP-Hridayan/aShellYou)<br><sub>★ 2.9k · Kotlin</sub> | A material you designed app for your ADB needs | [Hridayan](https://github.com/DP-Hridayan) | [Short](https://youtube.com/shorts/j1DK5qlT14Q) · [Reel](https://www.instagram.com/reel/DhqCJhLB-Tt/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n62gfy2wna2n) | 2027-01-01 |
 | [**expo/exact**](https://github.com/expo/exact)<br><sub>★ 6.4k · Rust</sub> | Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. | [Expo team](https://github.com/expo) | [Short](https://youtube.com/shorts/nLDEKG-id2o) · [Reel](https://www.instagram.com/reel/Dhpf5sXhuWP/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zvoqe5m72c) | 2027-01-01 |
 | [**iina/iina**](https://github.com/iina/iina)<br><sub>★ 48k · Swift</sub> | The modern video player for macOS. | [IINA team](https://github.com/iina) | [Short](https://youtube.com/shorts/9kvPmD55SA0) · [Reel](https://www.instagram.com/reel/Dho9f70h0Bj/) · [Bluesky](https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n5zev75utc2a) | 2027-01-01 |
